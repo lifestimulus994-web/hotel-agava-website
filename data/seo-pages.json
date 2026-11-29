@@ -326,16 +326,16 @@
   {
     "path": "/en/jacuzzi-rooms-tbilisi/",
     "lang": "en",
-    "label": "Hotel with Jacuzzi in Room, Tbilisi | Private Suites — Hotel Agava",
+    "label": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
     "defaults": {
-      "title": "Hotel with Jacuzzi in Room, Tbilisi | Private Suites — Hotel Agava",
+      "title": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
       "description": "Compare two private jacuzzi rooms at Hotel Agava in Tbilisi: the super suite and the 30 m² suite with a city view. Both rooms accommodate two guests.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Hotel with Jacuzzi in Room, Tbilisi | Private Suites — Hotel Agava",
+      "title": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
       "description": "Compare two private jacuzzi rooms at Hotel Agava in Tbilisi: the super suite and the 30 m² suite with a city view. Both rooms accommodate two guests.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
@@ -650,16 +650,16 @@
   {
     "path": "/hotel-dighomi-tbilisi/",
     "lang": "ka",
-    "label": "სასტუმრო დიღომში, ბელიაშვილის ქუჩაზე | Hotel Agava",
+    "label": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
     "defaults": {
-      "title": "სასტუმრო დიღომში, ბელიაშვილის ქუჩაზე | Hotel Agava",
+      "title": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
       "description": "Hotel Agava — კომფორტული სასტუმრო დიღომში, აკაკი ბელიაშვილის 161-ში. პარკინგი, Wi-Fi, საოჯახო და ჯაკუზიანი ნომრები, 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმრო დიღომში, ბელიაშვილის ქუჩაზე | Hotel Agava",
+      "title": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
       "description": "Hotel Agava — კომფორტული სასტუმრო დიღომში, აკაკი ბელიაშვილის 161-ში. პარკინგი, Wi-Fi, საოჯახო და ჯაკუზიანი ნომრები, 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
@@ -704,17 +704,17 @@
   {
     "path": "/",
     "lang": "ka",
-    "label": "სასტუმრო თბილისში, დიღომში | Hotel Agava",
+    "label": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
     "defaults": {
-      "title": "სასტუმრო თბილისში, დიღომში | Hotel Agava",
-      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე — სტანდარტული და საოჯახო ნომრები, ლუქსი ჯაკუზით, Wi-Fi და პარკინგი. შეარჩიეთ თარიღები და დაჯავშნეთ პირდაპირ.",
+      "title": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
+      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე - ნომრები და ლუქსები ჯაკუზით, საუზმე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმრო თბილისში, დიღომში | Hotel Agava",
-      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე — სტანდარტული და საოჯახო ნომრები, ლუქსი ჯაკუზით, Wi-Fi და პარკინგი. შეარჩიეთ თარიღები და დაჯავშნეთ პირდაპირ.",
+      "title": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
+      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე - ნომრები და ლუქსები ჯაკუზით, საუზმე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -851,14 +851,14 @@
     "label": "ლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
     "defaults": {
       "title": "ლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "ლუქსი სასტუმრო „აგავაში“ — ელეგანტური 28 მ² სივრცე ბაროკოს სტილში, King ზომის საწოლით, პანორამული ჭერით, მაცივრითა და კონდიციონერით. დახვეწილი კომფორტი თბილისში.",
+      "description": "ლუქსი სასტუმრო „აგავაში“ - 28 მ² ბაროკოს სტილის ოთახი King ზომის საწოლით, პანორამული ჭერით, მაცივრითა და კონდიციონერით. 2 სტუმარზე, თბილისი.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "ლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "ლუქსი სასტუმრო „აგავაში“ — ელეგანტური 28 მ² სივრცე ბაროკოს სტილში, King ზომის საწოლით, პანორამული ჭერით, მაცივრითა და კონდიციონერით. დახვეწილი კომფორტი თბილისში.",
+      "description": "ლუქსი სასტუმრო „აგავაში“ - 28 მ² ბაროკოს სტილის ოთახი King ზომის საწოლით, პანორამული ჭერით, მაცივრითა და კონდიციონერით. 2 სტუმარზე, თბილისი.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -887,14 +887,14 @@
     "label": "სუპერლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
     "defaults": {
       "title": "სუპერლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "სუპერლუქსი — ფართო 36 მ² ოთახი ბაროკოს სტილის ინტერიერით, King ზომის საწოლითა და პანორამული ჭერით. მაქსიმალური კომფორტი ორი სტუმრისთვის სასტუმრო „აგავაში“, თბილისში.",
+      "description": "სუპერლუქსი - 36 მ² ოთახი ბაროკოს სტილის ინტერიერით, King ზომის საწოლითა და პანორამული ჭერით. ორი სტუმრისთვის, სასტუმრო „აგავა“, თბილისი.",
       "og_image": "https://hotelagava.ge/assets/agava-superlux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "სუპერლუქსი — 2 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "სუპერლუქსი — ფართო 36 მ² ოთახი ბაროკოს სტილის ინტერიერით, King ზომის საწოლითა და პანორამული ჭერით. მაქსიმალური კომფორტი ორი სტუმრისთვის სასტუმრო „აგავაში“, თბილისში.",
+      "description": "სუპერლუქსი - 36 მ² ოთახი ბაროკოს სტილის ინტერიერით, King ზომის საწოლითა და პანორამული ჭერით. ორი სტუმრისთვის, სასტუმრო „აგავა“, თბილისი.",
       "og_image": "https://hotelagava.ge/assets/agava-superlux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -905,14 +905,14 @@
     "label": "ორ ოთახიანი ლუქსი — 5 სტუმარზე — სასტუმრო აგავა · თბილისი",
     "defaults": {
       "title": "ორ ოთახიანი ლუქსი — 5 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "ოროთახიანი ლუქსი — 45 მ² ფართობის სივრცე, ორი ცალკე ოთახი და სამი საწოლი 5 სტუმრამდე. პანორამული ჭერი, კონდიციონერი და მაცივარი. საუკეთესო არჩევანი დიდი ოჯახებისა და ჯგუფებისთვის თბილისში.",
+      "description": "ოროთახიანი ლუქსი - 45 მ², ორი ცალკე ოთახი და სამი საწოლი 5 სტუმრამდე. პანორამული ჭერი, კონდიციონერი, მაცივარი. ოჯახებისა და ჯგუფებისთვის.",
       "og_image": "https://hotelagava.ge/assets/room-twobedlux-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "ორ ოთახიანი ლუქსი — 5 სტუმარზე — სასტუმრო აგავა · თბილისი",
-      "description": "ოროთახიანი ლუქსი — 45 მ² ფართობის სივრცე, ორი ცალკე ოთახი და სამი საწოლი 5 სტუმრამდე. პანორამული ჭერი, კონდიციონერი და მაცივარი. საუკეთესო არჩევანი დიდი ოჯახებისა და ჯგუფებისთვის თბილისში.",
+      "description": "ოროთახიანი ლუქსი - 45 მ², ორი ცალკე ოთახი და სამი საწოლი 5 სტუმრამდე. პანორამული ჭერი, კონდიციონერი, მაცივარი. ოჯახებისა და ჯგუფებისთვის.",
       "og_image": "https://hotelagava.ge/assets/room-twobedlux-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1100,16 +1100,16 @@
   {
     "path": "/ru/jacuzzi-rooms-tbilisi/",
     "lang": "ru",
-    "label": "Отель с джакузи в номере в Тбилиси | Люксы с джакузи — Отель Агава",
+    "label": "Отель с джакузи в номере, Тбилиси | Отель Агава",
     "defaults": {
-      "title": "Отель с джакузи в номере в Тбилиси | Люксы с джакузи — Отель Агава",
+      "title": "Отель с джакузи в номере, Тбилиси | Отель Агава",
       "description": "Сравните два номера с личным джакузи в отеле Агава в Тбилиси: суперлюкс и люкс 30 м² с видом на город. Оба номера рассчитаны на двоих гостей.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Отель с джакузи в номере в Тбилиси | Люксы с джакузи — Отель Агава",
+      "title": "Отель с джакузи в номере, Тбилиси | Отель Агава",
       "description": "Сравните два номера с личным джакузи в отеле Агава в Тбилиси: суперлюкс и люкс 30 м² с видом на город. Оба номера рассчитаны на двоих гостей.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
@@ -1643,14 +1643,14 @@
     "label": "Tiflis'te çiftler için otel | Romantik odalar — Otel Agava",
     "defaults": {
       "title": "Tiflis'te çiftler için otel | Romantik odalar — Otel Agava",
-      "description": "Tiflis Dighomi'deki Hotel Agava'da iki kişilik konaklama: standart odaları, süitleri ve özel jakuzili odaları karşılaştırın, seçtiğiniz tarihlerde fiyatları görün.",
+      "description": "Tiflis Dighomi'deki Hotel Agava'da çiftler için konaklama: standart odalar, süitler ve özel jakuzili odalar. Tarihlerinize göre fiyatları görün.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi-2.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "Tiflis'te çiftler için otel | Romantik odalar — Otel Agava",
-      "description": "Tiflis Dighomi'deki Hotel Agava'da iki kişilik konaklama: standart odaları, süitleri ve özel jakuzili odaları karşılaştırın, seçtiğiniz tarihlerde fiyatları görün.",
+      "description": "Tiflis Dighomi'deki Hotel Agava'da çiftler için konaklama: standart odalar, süitler ve özel jakuzili odalar. Tarihlerinize göre fiyatları görün.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi-2.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1679,14 +1679,14 @@
     "label": "Tiflis Dighomi Oteli | Hotel Agava",
     "defaults": {
       "title": "Tiflis Dighomi Oteli | Hotel Agava",
-      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161’de müsaitliği kontrol edin, doğrudan rezervasyon yapın.",
+      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161. Doğrudan rezervasyon yapın.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
       "title": "Tiflis Dighomi Oteli | Hotel Agava",
-      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161’de müsaitliği kontrol edin, doğrudan rezervasyon yapın.",
+      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161. Doğrudan rezervasyon yapın.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -1715,14 +1715,14 @@
     "label": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
     "defaults": {
       "title": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
-      "description": "Hotel Agava'nın Tiflis'teki oda fiyatlarını ve tekliflerini inceleyin. Seyahat tarihlerinizdeki indirimleri, fiyata dâhil hizmetleri ve rezervasyon koşullarını görün.",
+      "description": "Hotel Agava'nın Tiflis'teki oda fiyatları ve teklifleri: tarihlerinize göre indirimler, fiyata dâhil hizmetler ve rezervasyon koşulları.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
-      "description": "Hotel Agava'nın Tiflis'teki oda fiyatlarını ve tekliflerini inceleyin. Seyahat tarihlerinizdeki indirimleri, fiyata dâhil hizmetleri ve rezervasyon koşullarını görün.",
+      "description": "Hotel Agava'nın Tiflis'teki oda fiyatları ve teklifleri: tarihlerinize göre indirimler, fiyata dâhil hizmetler ve rezervasyon koşulları.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1877,14 +1877,14 @@
     "label": "İki Odalı Süit — 5 misafir — Otel Agava · Tiflis",
     "defaults": {
       "title": "İki Odalı Süit — 5 misafir — Otel Agava · Tiflis",
-      "description": "İki odalı süit — iki ayrı oda ve 5 misafire kadar üç yataklı 45 m². Panoramik tavan, klima ve buzdolabı. Tiflis'te kalabalık aileler ve gruplar için en iyi seçim.",
+      "description": "İki odalı süit - 45 m², iki ayrı oda ve üç yatak, 5 misafire kadar. Panoramik tavan, klima ve buzdolabı. Tiflis'te aileler ve gruplar için.",
       "og_image": "https://hotelagava.ge/assets/room-twobedlux-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
       "title": "İki Odalı Süit — 5 misafir — Otel Agava · Tiflis",
-      "description": "İki odalı süit — iki ayrı oda ve 5 misafire kadar üç yataklı 45 m². Panoramik tavan, klima ve buzdolabı. Tiflis'te kalabalık aileler ve gruplar için en iyi seçim.",
+      "description": "İki odalı süit - 45 m², iki ayrı oda ve üç yatak, 5 misafire kadar. Panoramik tavan, klima ve buzdolabı. Tiflis'te aileler ve gruplar için.",
       "og_image": "https://hotelagava.ge/assets/room-twobedlux-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
