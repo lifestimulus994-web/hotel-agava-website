@@ -20,6 +20,7 @@ const P = s => `<span data-price="${s}">${R[s].price}</span>`;
 
 const T = {
   ka: {
+    loc: 'მანძილები', locTxt: 'აშშ-ის საელჩო დაახლოებით 800 მ (ფეხით 10-15 წუთი) · სარაჯიშვილის მეტრო დაახლოებით 2.2 კმ · აეროპორტი დაახლოებით 23 კმ · ცენტრი მანქანით 20-30 წუთი',
     head: 'მოკლედ', cur: '₾',
     hotel: 'სასტუმრო', rooms: 'ნომრები', free: 'უფასოდ', paid: 'დამატებით', rules: 'წესები', not: 'რა არ არის',
     hotelTxt: '21 ნომერი, 8 ტიპი · დიღომი, აკაკი ბელიაშვილის 161 · Google-ზე <span data-gbp="rating">4.8</span>',
@@ -36,6 +37,7 @@ const T = {
     work: 'Wi-Fi მუშაობს ნომრებშიც და საერთო სივრცეებშიც',
   },
   en: {
+    loc: 'Distances', locTxt: 'US Embassy about 800 m (10-15 minutes on foot) · Sarajishvili metro about 2.2 km · airport about 23 km · city centre 20-30 minutes by car',
     head: 'In short', cur: 'GEL',
     hotel: 'The hotel', rooms: 'Rooms', free: 'Free', paid: 'Paid extras', rules: 'House rules', not: 'What there is not',
     hotelTxt: '21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · <span data-gbp="rating">4.8</span> on Google',
@@ -52,6 +54,7 @@ const T = {
     work: 'Wi-Fi works both in the rooms and in the shared areas',
   },
   ru: {
+    loc: 'Расстояния', locTxt: 'посольство США примерно 800 м (10-15 минут пешком) · метро Сараджишвили примерно 2,2 км · аэропорт примерно 23 км · центр 20-30 минут на машине',
     head: 'Коротко', cur: '₾',
     hotel: 'Отель', rooms: 'Номера', free: 'Бесплатно', paid: 'За отдельную плату', rules: 'Правила', not: 'Чего нет',
     hotelTxt: '21 номер, 8 типов · Дигоми, ул. Акакия Белиашвили, 161 · <span data-gbp="rating">4.8</span> в Google',
@@ -68,6 +71,7 @@ const T = {
     work: 'Wi-Fi работает и в номерах, и в общих зонах',
   },
   tr: {
+    loc: 'Mesafeler', locTxt: 'ABD Büyükelçiliği yaklaşık 800 m (yürüyerek 10-15 dakika) · Saracişvili metrosu yaklaşık 2,2 km · havalimanı yaklaşık 23 km · şehir merkezi arabayla 20-30 dakika',
     head: 'Kısaca', cur: '₾',
     hotel: 'Otel', rooms: 'Odalar', free: 'Ücretsiz', paid: 'Ek ücretli', rules: 'Kurallar', not: 'Otelde olmayanlar',
     hotelTxt: '21 oda, 8 tip · Dighomi, Akaki Beliaşvili Cad. 161 · Google’da <span data-gbp="rating">4.8</span>',
@@ -94,9 +98,11 @@ const PAGES = {
   'home':                      t => [[t.hotel, t.hotelTxt], [t.rooms, t.range(RANGE)], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt]],
   'business-hotel-tbilisi':    t => [[t.rooms, t.two()], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt], [t.not, t.notTxt]],
   'family-hotel-tbilisi':      t => [[t.rooms, t.fam()], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt]],
-  'jacuzzi-rooms-tbilisi':     t => [[t.rooms, t.jac()], [t.hotel, t.jacNote], [t.free, t.freeTxt], [t.rules, t.rulesTxt], [t.not, t.notTxt]],
   'hotel-for-couples-tbilisi': t => [[t.rooms, `${t.two()} · ${t.jac()}`], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt]],
   'amenities':                 t => [[t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt], [t.not, t.notTxt]],
+  'hotel-dighomi-tbilisi':     t => [[t.hotel, t.hotelTxt], [t.loc, t.locTxt], [t.rooms, t.range(RANGE)], [t.free, t.freeTxt], [t.rules, t.rulesTxt]],
+  'hotel-near-us-embassy-tbilisi': t => [[t.loc, t.locTxt], [t.hotel, t.hotelTxt], [t.rooms, t.range(RANGE)], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.rules, t.rulesTxt]],
+  'jacuzzi-rooms-tbilisi':     t => [[t.rooms, t.jac()], [t.hotel, `${t.jacNote} · ${t.hotelTxt}`], [t.loc, t.locTxt], [t.free, t.freeTxt], [t.rules, t.rulesTxt], [t.not, t.notTxt]],
   'offers':                    t => [[t.rooms, t.range(RANGE)], [t.free, t.freeTxt], [t.paid, t.paidTxt], [t.hotel, t.book], [t.rules, t.rulesTxt]],
 };
 
@@ -121,7 +127,13 @@ for (const key of Object.keys(PAGES)) {
     }
     const at = h.indexOf('<!-- landing-article -->');
     const at2 = at >= 0 ? at : h.indexOf('<section class="landing-article"');
-    if (at2 < 0) { console.log('  ⚠️  no landing article in', f); continue; }
+    if (at2 < 0) {
+      /* location pages have no landing article: put the box under the hero, before the buttons */
+      const act = h.indexOf('<div class="rdp-actions">');
+      if (act < 0) { console.log('  ⚠️  no landing article in', f); continue; }
+      if (!CHECK) fs.writeFileSync(f, h.slice(0, act) + box(lang, key).trimStart() + '\n      ' + h.slice(act));
+      done++; continue;
+    }
     /* the homepage keeps its block inside the section, after the opening div */
     let ins = at2;
     if (at < 0) {
