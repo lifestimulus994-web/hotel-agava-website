@@ -1,6 +1,6 @@
 # Hotel Agava — full reference
 
-> Every fact the site states about the hotel, generated from the English pages on 2026-12-01.
+> Every fact the site states about the hotel, generated from the English pages on 2026-12-02.
 > Georgian: https://hotelagava.ge/ · Russian: /ru/ · Turkish: /tr/
 > Prices are in Georgian lari (GEL, ₾) and are per room per night unless noted.
 
@@ -8,7 +8,7 @@
 https://hotelagava.ge/en/
 Stay at Hotel Agava in Dighomi, Tbilisi: standard and family rooms, jacuzzi suites, Wi-Fi and parking. Check availability and book directly at Beliashvili 161.
 - The hotel: 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
-- Rooms: 140–400 GEL per night
+- Rooms: 145–400 GEL per night
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - Paid extras: breakfast 30 GEL (08:00–11:00) · transfer 70/50 GEL · laundry 10 GEL (12 hours)
 - House rules: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
@@ -114,15 +114,15 @@ Q&A:
 https://hotelagava.ge/en/rooms/standard/
 Standard room at Hotel Agava: a comfortable 22 m² for two with a panoramic ceiling, air conditioning, free Wi-Fi and a private bathroom. Ideal for short stays.
 - Size and guests: 22 m², 2 guests, 1 bed
-- Price: 140 GEL per night · breakfast is extra — 30 GEL per guest
+- Price: 145 GEL per night · breakfast is extra — 30 GEL per guest
 - In the room: Free Wi-Fi · Air conditioning · Bathroom
 - At the hotel: the hotel has 7 rooms of this type · free parking · a lift to all four floors · 24/7 reception
 - Check-in and check-out: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
 
 Q&A:
 - How big is the Standard Room? — The Standard Room is 22 m², for two guests.
-- How much does the Standard Room cost? — The Standard Room costs 140 GEL per night — the most affordable option for two guests.
-- What's the difference between the Standard Room and the Deluxe Room? — The Deluxe Room is 28 m², with a King-size bed, and costs 240 GEL. The Standard Room is 22 m² and costs 140 GEL.
+- How much does the Standard Room cost? — The Standard Room costs 145 GEL per night — the most affordable option for two guests.
+- What's the difference between the Standard Room and the Deluxe Room? — The Deluxe Room is 28 m², with a King-size bed, and costs 240 GEL. The Standard Room is 22 m² and costs 145 GEL.
 - How do I pay? — Payment is on site, in cash only. Check-in from 13:00, check-out by 12:00.
 
 ## Superior Suite — 2 guests
@@ -194,7 +194,7 @@ Plan your Tbilisi stay with Hotel Agava: explore information for business travel
 ## Hotel for business travellers in Tbilisi
 https://hotelagava.ge/en/business-hotel-tbilisi/
 Hotel Agava for business travellers in Tbilisi: free Wi-Fi in every room, free secure parking, 24/7 reception, airport transfer and 12-hour laundry.
-- Rooms: standard 140 GEL · deluxe 240 GEL · superior 300 GEL
+- Rooms: standard 145 GEL · deluxe 240 GEL · superior 300 GEL
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - Paid extras: breakfast 30 GEL (08:00–11:00) · transfer 70/50 GEL · laundry 10 GEL (12 hours)
 - House rules: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
@@ -233,7 +233,7 @@ https://hotelagava.ge/en/hotel-dighomi-tbilisi/
 Hotel Agava — a comfortable hotel in Dighomi, at 161 Akaki Beliashvili Street. Parking, Wi-Fi, family and jacuzzi rooms, 24/7 reception.
 - The hotel: 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
 - Distances: US Embassy about 800 m (10-15 minutes on foot) · Sarajishvili metro about 2.2 km · airport about 23 km · city centre 20-30 minutes by car
-- Rooms: 140–400 GEL per night
+- Rooms: 145–400 GEL per night
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - House rules: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
 
@@ -247,7 +247,7 @@ Q&A:
 ## Hotel for couples in Tbilisi
 https://hotelagava.ge/en/hotel-for-couples-tbilisi/
 Plan a stay for two at Hotel Agava in Dighomi, Tbilisi. Compare standard rooms, suites and private jacuzzi rooms, then check rates for your chosen dates.
-- Rooms: standard 140 GEL · deluxe 240 GEL · superior 300 GEL · super suite with jacuzzi — King bed, 400 GEL · jacuzzi suite — 30 m², city view, 300 GEL
+- Rooms: standard 145 GEL · deluxe 240 GEL · superior 300 GEL · super suite with jacuzzi — King bed, 400 GEL · jacuzzi suite — 30 m², city view, 300 GEL
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - Paid extras: breakfast 30 GEL (08:00–11:00) · transfer 70/50 GEL · laundry 10 GEL (12 hours)
 - House rules: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
@@ -265,7 +265,7 @@ https://hotelagava.ge/en/hotel-near-us-embassy-tbilisi/
 Hotel Agava is roughly 800 metres from the US Embassy. Comfortable rooms, parking, Wi-Fi and a 24/7 reception — book direct.
 - Distances: US Embassy about 800 m (10-15 minutes on foot) · Sarajishvili metro about 2.2 km · airport about 23 km · city centre 20-30 minutes by car
 - The hotel: 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
-- Rooms: 140–400 GEL per night
+- Rooms: 145–400 GEL per night
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - Paid extras: breakfast 30 GEL (08:00–11:00) · transfer 70/50 GEL · laundry 10 GEL (12 hours)
 - House rules: check-in from 13:00, check-out by 12:00 · payment on site, in cash only
@@ -299,7 +299,7 @@ Q&A:
 ## Affordable hotel in Tbilisi
 https://hotelagava.ge/en/offers/
 Explore Hotel Agava room rates and offers in Tbilisi. Check discounts for your travel dates, included services and direct booking conditions before your stay.
-- Rooms: 140–400 GEL per night
+- Rooms: 145–400 GEL per night
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
 - Paid extras: breakfast 30 GEL (08:00–11:00) · transfer 70/50 GEL · laundry 10 GEL (12 hours)
 - The hotel: Direct booking: on the site, by phone on +995 597 12 12 12 or on WhatsApp
