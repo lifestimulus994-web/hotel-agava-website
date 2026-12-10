@@ -127,6 +127,8 @@
       btn.setAttribute("data-src", it.src);
       if (label) btn.setAttribute("aria-label", label + " " + (i + 1));
       var img = document.createElement("img");
+      img.width = 1200;
+      img.height = 900;
       img.alt = alt;
       img.loading = "lazy";
       if (it.srcset) { img.setAttribute("srcset", it.srcset); img.setAttribute("sizes", "84px"); }
@@ -135,8 +137,8 @@
       btn.appendChild(img);
       strip.appendChild(btn);
     });
-    main.removeAttribute("width");
-    main.removeAttribute("height");
+    main.setAttribute("width", "1200");
+    main.setAttribute("height", "900");
     guard(main, "");
     show(strip.querySelector(".rdp-thumb"));
   }).catch(function () {});

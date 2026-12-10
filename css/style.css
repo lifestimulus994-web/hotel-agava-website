@@ -1315,13 +1315,26 @@ h1, h2, h3, .footer p, .rdp-crumb { overflow-wrap: anywhere; }
   margin-bottom: 16px;
 }
 
-.footer__nav { display: grid; gap: 10px; justify-items: start; }
+.footer__nav { display: grid; gap: 10px; justify-items: start; align-content: start; }
 .footer__nav a {
   font-size: 14px;
   transition: color .2s;
   padding-block: 2px;
 }
 .footer__nav a:hover { color: var(--gold-light); }
+
+@media (min-width: 1025px) {
+  .footer__grid:has(> :nth-child(3):last-child) {
+    grid-template-columns: 1.25fr 1.65fr 1.15fr;
+  }
+  .footer__grid:has(> :nth-child(3):last-child) .footer__nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 28px;
+  }
+  .footer__grid:has(> :nth-child(3):last-child) .footer__nav h2 {
+    grid-column: 1 / -1;
+  }
+}
 
 .footer__contact p { font-size: 14px; margin-bottom: 8px; }
 
