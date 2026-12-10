@@ -22,7 +22,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/DejaVuSans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=2026121003">
+  <link rel="stylesheet" href="/css/style.css?v=2026121004">
   <style>
     .navbar { background: rgba(250,247,241,.96); box-shadow: var(--shadow-sm); padding-block: 6px; }
     .navbar__logo { width: 44px; height: 44px; filter: none; }
@@ -30,9 +30,9 @@
     .navbar__link { color: var(--ink-soft); }
     .navbar__link:hover, .navbar__link.is-active { color: var(--ink); }
     .lang-switch { border-color: var(--line); }
-    .lang-switch button { color: var(--muted); }
-    .lang-switch button:hover { color: var(--ink); }
-    .lang-switch button.is-active { color: #FFF; }
+    .lang-switch button, .lang-switch a { color: var(--muted); }
+    .lang-switch button:hover, .lang-switch a:hover { color: var(--ink); }
+    .lang-switch button.is-active, .lang-switch a.is-active { color: #FFF; }
     .navbar__burger span { background: var(--ink); }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://hotelagava.ge/ru/privacy/","url":"https://hotelagava.ge/ru/privacy/","inLanguage":"ru","dateModified":"2026-12-10","isPartOf":{"@type":"WebSite","name":"სასტუმრო აგავა","url":"https://hotelagava.ge/"}}</script>
@@ -58,10 +58,10 @@
         <a href="/ru/#contact" class="navbar__link">Контакты</a>
       </nav>
       <div class="lang-switch" id="langSwitch" role="group" aria-label="ენა / Language / Язык / Dil">
-        <button type="button" data-lang="ka">ქარ</button>
-        <button type="button" data-lang="en">ENG</button>
-        <button type="button" data-lang="ru">РУС</button>
-        <button type="button" data-lang="tr">TR</button>
+        <a href="/privacy/" data-lang="ka">ქარ</a>
+        <a href="/en/privacy/" data-lang="en">ENG</a>
+        <a href="/ru/privacy/" data-lang="ru" class="is-active" aria-current="page">РУС</a>
+        <a href="/tr/privacy/" data-lang="tr">TR</a>
       </div>
       <a class="btn btn--gold navbar__cta" href="/ru/#book">Забронировать</a>
     </div>
@@ -131,10 +131,10 @@
     </div>
   </footer>
 
-  <script defer src="/js/ga.js?v=2026121003"></script>
-  <script defer src="/js/track.js?v=2026121003"></script>
-  <script defer src="/js/i18n.js?v=2026121003"></script>
+  <script defer src="/js/ga.js?v=2026121004"></script>
+  <script defer src="/js/track.js?v=2026121004"></script>
+  <script defer src="/js/i18n.js?v=2026121004"></script>
   <script defer src="/js/seo-meta.js?v=seo-20261103"></script>
-  <script defer src="/js/navigation.js?v=2026121003"></script>
+  <script defer src="/js/navigation.js?v=2026121004"></script>
 </body>
 </html>

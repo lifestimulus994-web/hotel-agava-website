@@ -18,7 +18,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/DejaVuSans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=2026121003">
+  <link rel="stylesheet" href="/css/style.css?v=2026121004">
   <style>
     /* No hero on these pages — the navbar sits on cream from the top, so it
        must render solid immediately. Inlined because /css/* and /js/* are
@@ -29,9 +29,9 @@
     .navbar__link { color: var(--ink-soft); }
     .navbar__link:hover, .navbar__link.is-active { color: var(--ink); }
     .lang-switch { border-color: var(--line); }
-    .lang-switch button { color: var(--muted); }
-    .lang-switch button:hover { color: var(--ink); }
-    .lang-switch button.is-active { color: #FFF; }
+    .lang-switch button, .lang-switch a { color: var(--muted); }
+    .lang-switch button:hover, .lang-switch a:hover { color: var(--ink); }
+    .lang-switch button.is-active, .lang-switch a.is-active { color: #FFF; }
     .navbar__burger span { background: var(--ink); }
     .lp-outro { margin-top: 64px; }
     @media (max-width: 640px) { .lp-outro { margin-top: 44px; } }
@@ -65,10 +65,10 @@
         <a href="/#contact" class="navbar__link">კონტაქტი</a>
       </nav>
       <div class="lang-switch" id="langSwitch" role="group" aria-label="ენა / Language / Язык / Dil">
-        <button type="button" data-lang="ka">ქარ</button>
-        <button type="button" data-lang="en">ENG</button>
-        <button type="button" data-lang="ru">РУС</button>
-        <button type="button" data-lang="tr">TR</button>
+        <a href="/offers/" data-lang="ka" class="is-active" aria-current="page">ქარ</a>
+        <a href="/en/offers/" data-lang="en">ENG</a>
+        <a href="/ru/offers/" data-lang="ru">РУС</a>
+        <a href="/tr/offers/" data-lang="tr">TR</a>
       </div>
       <a class="btn btn--gold navbar__cta" href="/#book">დაჯავშნა</a>
     </div>
@@ -338,12 +338,12 @@
     </div>
   </footer>
 
-  <script defer src="/js/ga.js?v=2026121003"></script>
-  <script defer src="/js/track.js?v=2026121003"></script>
-  <script defer src="/js/config.js?v=2026121003"></script>
-  <script defer src="/js/i18n.js?v=2026121003"></script>
-  <script defer src="/js/main.js?v=2026121003"></script>
+  <script defer src="/js/ga.js?v=2026121004"></script>
+  <script defer src="/js/track.js?v=2026121004"></script>
+  <script defer src="/js/config.js?v=2026121004"></script>
+  <script defer src="/js/i18n.js?v=2026121004"></script>
+  <script defer src="/js/main.js?v=2026121004"></script>
   <script defer src="/js/seo-meta.js?v=seo-20261103"></script>
-  <script defer src="/js/navigation.js?v=2026121003"></script>
+  <script defer src="/js/navigation.js?v=2026121004"></script>
 </body>
 </html>

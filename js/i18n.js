@@ -22,6 +22,14 @@
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-lang]");
     if (!b) return;
+    if (b.tagName === "A" && b.getAttribute("href")) {
+      if (b.classList.contains("is-active")) { e.preventDefault(); return; }
+      if (location.hash && b.getAttribute("href").indexOf("#") === -1) {
+        e.preventDefault();
+        location.href = b.getAttribute("href") + location.hash;
+      }
+      return;
+    }
     e.preventDefault();
     var L = b.getAttribute("data-lang");
     var edition = b.getAttribute("data-lang-href");

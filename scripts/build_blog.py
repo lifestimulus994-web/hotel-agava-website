@@ -229,7 +229,10 @@ def page(p, lang="ka", others=()):
     seo_title = p.get("seo_title") or short_title(p["title"], ui["hotel"])
     alternates = "".join(f'\n  <link rel="alternate" hreflang="{L}" href="{SITE}{prefix(L)}/blog/{slug}/">' for L in p.get("variants", [lang]))
     alternates += f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}/blog/{slug}/">'
-    switcher = "".join(f'<button type="button" data-lang="{L}" data-lang-href="{prefix(L)}/blog/{slug + "/" if L in p.get("variants", [lang]) else ""}">{label}</button>' for L, label in [("ka","ქარ"),("en","ENG"),("ru","РУС"),("tr","TR")])
+    switcher = "".join(
+        f'<a href="{prefix(L)}/blog/{slug + "/" if L in p.get("variants", [lang]) else ""}" data-lang="{L}" data-lang-href="{prefix(L)}/blog/{slug + "/" if L in p.get("variants", [lang]) else ""}"{" class=\"is-active\" aria-current=\"page\"" if L == lang else ""}>{label}</a>'
+        for L, label in [("ka","ქარ"),("en","ENG"),("ru","РУС"),("tr","TR")]
+    )
     title = p["title"]
     desc = (p.get("excerpt") or title).strip()
     cover = p.get("cover_url") or f"{SITE}/assets/hero.jpg"
