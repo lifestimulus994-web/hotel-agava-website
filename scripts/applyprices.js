@@ -80,24 +80,39 @@ function faqSchema(f, h) {
   });
 }
 
-/* the Offer (and optional UnitPriceSpecification) under each HotelRoom, found by the room's own url */
+/* keep every room Offer (and its UnitPriceSpecification) synced with rooms-data.js */
+function updateOfferNode(node) {
+  if (!node || typeof node !== 'object') return false;
+  if (Array.isArray(node)) {
+    let hit = false;
+    for (const x of node) if (updateOfferNode(x)) hit = true;
+    return hit;
+  }
+  let hit = false;
+  if (node['@type'] === 'Offer') {
+    const u = String(node.url || (node.itemOffered && node.itemOffered.url) || '');
+    const m = /^https:\/\/hotelagava\.ge\/(?:[a-z]{2}\/)?rooms\/([a-z0-9-]+)\/$/.exec(u);
+    if (m && BY[m[1]]) {
+      const want = pays(BY[m[1]]);
+      if (node.price !== want) { node.price = want; hit = true; }
+      if (node.priceSpecification && typeof node.priceSpecification === 'object' && node.priceSpecification.price !== want) {
+        node.priceSpecification.price = want; hit = true;
+      }
+    }
+  }
+  for (const k of Object.keys(node)) {
+    if (updateOfferNode(node[k])) hit = true;
+  }
+  return hit;
+}
+
 function offerSchema(h) {
   return h.replace(/(<script type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g, (all, open, body, close) => {
     if (!body.includes('"HotelRoom"')) return all;
-    body = body.replace(/("url":"https:\/\/hotelagava\.ge\/(?:[a-z]{2}\/)?rooms\/([a-z0-9-]+)\/"[\s\S]*?"@type":"Offer","price":)(\d+)([\s\S]*?"@type":"UnitPriceSpecification","price":)(\d+)/g,
-      (m, head, slug, _p1, mid, _p2) => {
-        if (!BY[slug]) return m;
-        if (head.indexOf('"@type":"HotelRoom"') > 0 || mid.indexOf('"@type":"HotelRoom"') > 0) return m;
-        return head + pays(BY[slug]) + mid + pays(BY[slug]);
-      });
-    body = body.replace(/("url":"https:\/\/hotelagava\.ge\/(?:[a-z]{2}\/)?rooms\/([a-z0-9-]+)\/"[\s\S]*?"@type":"Offer","price":)(\d+)/g,
-      (m, head, slug, _p) => {
-        if (!BY[slug]) return m;
-        /* never reach past the next room into its offer */
-        if (head.indexOf('"@type":"HotelRoom"') > 0) return m;
-        return head + pays(BY[slug]);
-      });
-    return open + body + close;
+    let data;
+    try { data = JSON.parse(body); } catch { return all; }
+    if (!updateOfferNode(data)) return all;
+    return open + JSON.stringify(data) + close;
   });
 }
 

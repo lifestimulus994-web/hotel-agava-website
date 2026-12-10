@@ -259,9 +259,31 @@ def check_prices(f, h, rooms):
     for a, b in re.findall(r'"priceRange":"(\d+)₾–(\d+)₾"', h):
         if (int(a), int(b)) != (lo, hi):
             fail(f, f"priceRange {a}–{b}, უნდა იყოს {lo}–{hi}")
-    for slug, p in re.findall(r'"url":"https://hotelagava\.ge/(?:[a-z]{2}/)?rooms/([a-z0-9-]+)/"[^{}]*?(?:\{[^{}]*\}[^{}]*?)*?"@type":"Offer","price":(\d+)', h):
-        if slug in rooms and int(p) != pays(rooms[slug]):
-            fail(f, f"{slug}: schema-ს Offer {p}, სტუმარი იხდის {pays(rooms[slug])}")
+    for block in re.findall(r'<script type="application/ld\+json"[^>]*>([\s\S]*?)</script>', h):
+        if '"Offer"' not in block or '/rooms/' not in block:
+            continue
+        try:
+            data = json.loads(block)
+        except Exception:
+            continue
+        stack = [data]
+        while stack:
+            cur = stack.pop()
+            if isinstance(cur, list):
+                stack.extend(cur)
+            elif isinstance(cur, dict):
+                if cur.get("@type") == "Offer":
+                    u = str(cur.get("url") or (cur.get("itemOffered") or {}).get("url") or "")
+                    m = re.match(r"^https://hotelagava\.ge/(?:[a-z]{2}/)?rooms/([a-z0-9-]+)/$", u)
+                    if m and m.group(1) in rooms:
+                        slug = m.group(1)
+                        want = pays(rooms[slug])
+                        if cur.get("price") is not None and int(cur["price"]) != want:
+                            fail(f, f"{slug}: schema-ს Offer {cur['price']}, სტუმარი იხდის {want}")
+                        ps = cur.get("priceSpecification")
+                        if isinstance(ps, dict) and ps.get("price") is not None and int(ps["price"]) != want:
+                            fail(f, f"{slug}: schema-ს UnitPriceSpecification {ps['price']}, სტუმარი იხდის {want}")
+                stack.extend(cur.values())
 
 
 # ── 7c. one Google rating, stated the same everywhere ────────────────────
