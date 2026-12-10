@@ -90,6 +90,24 @@
     }
   },
   {
+    "path": "/blog/sastumro-jakuzit-tbilisshi-rogor-avirchiot/",
+    "lang": "ka",
+    "label": "სასტუმრო ჯაკუზით თბილისში — სასტუმრო აგავა",
+    "defaults": {
+      "title": "სასტუმრო ჯაკუზით თბილისში — სასტუმრო აგავა",
+      "description": "როგორ შევარჩიოთ სასტუმრო ჯაკუზით თბილისში: პირადი თუ საერთო სპა, რა შევამოწმოთ ჯავშნამდე და რით განსხვავდება ორი ჯაკუზიანი ნომერი სასტუმრო აგავაში.",
+      "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.webp",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "has_alternates": true,
+    "applied": {
+      "title": "სასტუმრო ჯაკუზით თბილისში — სასტუმრო აგავა",
+      "description": "როგორ შევარჩიოთ სასტუმრო ჯაკუზით თბილისში: პირადი თუ საერთო სპა, რა შევამოწმოთ ჯავშნამდე და რით განსხვავდება ორი ჯაკუზიანი ნომერი სასტუმრო აგავაში.",
+      "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.webp",
+      "robots": "index, follow, max-image-preview:large"
+    }
+  },
+  {
     "path": "/blog/sastumro-ori-adamianistvis-kalakidan-gausvlelad/",
     "lang": "ka",
     "label": "სასტუმრო ორი ადამიანისთვის — სასტუმრო აგავა",
