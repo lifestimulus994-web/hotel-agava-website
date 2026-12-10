@@ -344,17 +344,17 @@
   {
     "path": "/en/offers/",
     "lang": "en",
-    "label": "Prices and offers | Hotel Agava Tbilisi",
+    "label": "Affordable Hotel in Tbilisi — Direct Rates & Offers | Agava",
     "defaults": {
-      "title": "Prices and offers | Hotel Agava Tbilisi",
-      "description": "Explore Hotel Agava room rates and offers in Tbilisi. Check discounts for your travel dates, included services and direct booking conditions before your stay.",
+      "title": "Affordable Hotel in Tbilisi — Direct Rates & Offers | Agava",
+      "description": "Direct booking discounts at Hotel Agava in Tbilisi with zero OTA commission. Free courtyard parking, Wi-Fi, 24/7 reception, and flexible cancellation.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Prices and offers | Hotel Agava Tbilisi",
-      "description": "Explore Hotel Agava room rates and offers in Tbilisi. Check discounts for your travel dates, included services and direct booking conditions before your stay.",
+      "title": "Affordable Hotel in Tbilisi — Direct Rates & Offers | Agava",
+      "description": "Direct booking discounts at Hotel Agava in Tbilisi with zero OTA commission. Free courtyard parking, Wi-Fi, 24/7 reception, and flexible cancellation.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -758,17 +758,17 @@
   {
     "path": "/offers/",
     "lang": "ka",
-    "label": "ფასები და შეთავაზებები | სასტუმრო აგავა, თბილისი",
+    "label": "იაფი და ხელმისაწვდომი სასტუმრო თბილისში — ფასები | აგავა",
     "defaults": {
-      "title": "ფასები და შეთავაზებები | სასტუმრო აგავა, თბილისი",
-      "description": "Hotel Agava-ს ნომრების ფასები და შეთავაზებები თბილისში. ნახეთ არჩეულ თარიღებზე მოქმედი ფასდაკლებები, ფასში შემავალი სერვისები და დაჯავშნის პირობები.",
+      "title": "იაფი და ხელმისაწვდომი სასტუმრო თბილისში — ფასები | აგავა",
+      "description": "სასტუმრო აგავას ფასები და პირდაპირი დაჯავშნის ფასდაკლებები თბილისში. საკომისიოს გარეშე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "ფასები და შეთავაზებები | სასტუმრო აგავა, თბილისი",
-      "description": "Hotel Agava-ს ნომრების ფასები და შეთავაზებები თბილისში. ნახეთ არჩეულ თარიღებზე მოქმედი ფასდაკლებები, ფასში შემავალი სერვისები და დაჯავშნის პირობები.",
+      "title": "იაფი და ხელმისაწვდომი სასტუმრო თბილისში — ფასები | აგავა",
+      "description": "სასტუმრო აგავას ფასები და პირდაპირი დაჯავშნის ფასდაკლებები თბილისში. საკომისიოს გარეშე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1046,17 +1046,17 @@
   {
     "path": "/ru/family-hotel-tbilisi/",
     "lang": "ru",
-    "label": "Отель для семьи в Тбилиси | Семейные номера — Отель Агава",
+    "label": "Семейный отель в Тбилиси — номера на 3–5 гостей | Агава",
     "defaults": {
-      "title": "Отель для семьи в Тбилиси | Семейные номера — Отель Агава",
-      "description": "Отель Агава предлагает комфортные семейные номера в Тбилиси на 3–5 гостей. Охраняемая парковка, Wi-Fi, завтрак и ресепшен 24/7.",
+      "title": "Семейный отель в Тбилиси — номера на 3–5 гостей | Агава",
+      "description": "Семейные номера на 3–4 человека и двухкомнатный люкс на 5 гостей в Тбилиси. Цена за номер, лифт, бесплатная парковка и стойка 24/7 — Отель Агава.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Отель для семьи в Тбилиси | Семейные номера — Отель Агава",
-      "description": "Отель Агава предлагает комфортные семейные номера в Тбилиси на 3–5 гостей. Охраняемая парковка, Wi-Fi, завтрак и ресепшен 24/7.",
+      "title": "Семейный отель в Тбилиси — номера на 3–5 гостей | Агава",
+      "description": "Семейные номера на 3–4 человека и двухкомнатный люкс на 5 гостей в Тбилиси. Цена за номер, лифт, бесплатная парковка и стойка 24/7 — Отель Агава.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1064,17 +1064,17 @@
   {
     "path": "/ru/hotel-dighomi-tbilisi/",
     "lang": "ru",
-    "label": "Отель в Дигоми, на улице Белиашвили | Отель Агава",
+    "label": "Отель в Тбилиси (Дигоми) с бесплатной парковкой | Агава",
     "defaults": {
-      "title": "Отель в Дигоми, на улице Белиашвили | Отель Агава",
-      "description": "Отель Агава — комфортный отель в Дигоми, на улице Акакия Белиашвили, 161. Парковка, Wi-Fi, семейные номера и номера с джакузи, ресепшен 24/7.",
+      "title": "Отель в Тбилиси (Дигоми) с бесплатной парковкой | Агава",
+      "description": "Отель Агава в районе Дигоми, Тбилиси: 4.8★ на Google, бесплатная парковка во дворе, стойка 24/7 и 800 м до посольства США. Прямое бронирование.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Отель в Дигоми, на улице Белиашвили | Отель Агава",
-      "description": "Отель Агава — комфортный отель в Дигоми, на улице Акакия Белиашвили, 161. Парковка, Wi-Fi, семейные номера и номера с джакузи, ресепшен 24/7.",
+      "title": "Отель в Тбилиси (Дигоми) с бесплатной парковкой | Агава",
+      "description": "Отель Агава в районе Дигоми, Тбилиси: 4.8★ на Google, бесплатная парковка во дворе, стойка 24/7 и 800 м до посольства США. Прямое бронирование.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1136,17 +1136,17 @@
   {
     "path": "/ru/jacuzzi-rooms-tbilisi/",
     "lang": "ru",
-    "label": "Отель с джакузи в номере, Тбилиси | Отель Агава",
+    "label": "Отель с джакузи в номере в Тбилиси — 2 люкса | Агава",
     "defaults": {
-      "title": "Отель с джакузи в номере, Тбилиси | Отель Агава",
-      "description": "Сравните два номера с личным джакузи в отеле Агава в Тбилиси: суперлюкс и люкс 30 м² с видом на город. Оба номера рассчитаны на двоих гостей.",
+      "title": "Отель с джакузи в номере в Тбилиси — 2 люкса | Агава",
+      "description": "Два номера с личным джакузи в отеле Агава в Тбилиси для пар. Бесплатная парковка, тихий район Дигоми, рейтинг 4.8★ и скидки при прямом бронировании.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Отель с джакузи в номере, Тбилиси | Отель Агава",
-      "description": "Сравните два номера с личным джакузи в отеле Агава в Тбилиси: суперлюкс и люкс 30 м² с видом на город. Оба номера рассчитаны на двоих гостей.",
+      "title": "Отель с джакузи в номере в Тбилиси — 2 люкса | Агава",
+      "description": "Два номера с личным джакузи в отеле Агава в Тбилиси для пар. Бесплатная парковка, тихий район Дигоми, рейтинг 4.8★ и скидки при прямом бронировании.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1154,17 +1154,17 @@
   {
     "path": "/ru/offers/",
     "lang": "ru",
-    "label": "Цены и предложения | Отель Агава, Тбилиси",
+    "label": "Недорогой отель в Тбилиси — цены и скидки | Отель Агава",
     "defaults": {
-      "title": "Цены и предложения | Отель Агава, Тбилиси",
-      "description": "Цены и предложения отеля Агава в Тбилиси. Проверьте скидки на даты поездки, узнайте, что входит в стоимость номера, и ознакомьтесь с условиями бронирования.",
+      "title": "Недорогой отель в Тбилиси — цены и скидки | Отель Агава",
+      "description": "Цены и скидки при прямом бронировании в отеле Агава в Тбилиси без комиссий. Бесплатная парковка во дворе, Wi-Fi и круглосуточная стойка.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Цены и предложения | Отель Агава, Тбилиси",
-      "description": "Цены и предложения отеля Агава в Тбилиси. Проверьте скидки на даты поездки, узнайте, что входит в стоимость номера, и ознакомьтесь с условиями бронирования.",
+      "title": "Недорогой отель в Тбилиси — цены и скидки | Отель Агава",
+      "description": "Цены и скидки при прямом бронировании в отеле Агава в Тбилиси без комиссий. Бесплатная парковка во дворе, Wi-Fi и круглосуточная стойка.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1658,17 +1658,17 @@
   {
     "path": "/tr/family-hotel-tbilisi/",
     "lang": "tr",
-    "label": "Tiflis'te aile oteli | Aile odaları — Otel Agava",
+    "label": "Tiflis Aile Oteli — 3–5 Kişilik Odalar | Otel Agava",
     "defaults": {
-      "title": "Tiflis'te aile oteli | Aile odaları — Otel Agava",
-      "description": "Otel Agava Tiflis'te 3–5 kişilik konforlu aile odaları sunuyor. Güvenli otopark, Wi-Fi, kahvaltı ve 24/7 resepsiyon.",
+      "title": "Tiflis Aile Oteli — 3–5 Kişilik Odalar | Otel Agava",
+      "description": "Tiflis'te 3, 4 ve 5 kişilik aile odaları ve 2 odalı süit. Oda başı fiyat, asansör, ücretsiz avlu otoparkı ve 7/24 resepsiyon — Otel Agava.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Tiflis'te aile oteli | Aile odaları — Otel Agava",
-      "description": "Otel Agava Tiflis'te 3–5 kişilik konforlu aile odaları sunuyor. Güvenli otopark, Wi-Fi, kahvaltı ve 24/7 resepsiyon.",
+      "title": "Tiflis Aile Oteli — 3–5 Kişilik Odalar | Otel Agava",
+      "description": "Tiflis'te 3, 4 ve 5 kişilik aile odaları ve 2 odalı süit. Oda başı fiyat, asansör, ücretsiz avlu otoparkı ve 7/24 resepsiyon — Otel Agava.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1676,17 +1676,17 @@
   {
     "path": "/tr/hotel-dighomi-tbilisi/",
     "lang": "tr",
-    "label": "Dighomi'de otel, Beliaşvili Caddesi | Otel Agava",
+    "label": "Tiflis Dighomi Otel — Ücretsiz Otoparklı | Otel Agava",
     "defaults": {
-      "title": "Dighomi'de otel, Beliaşvili Caddesi | Otel Agava",
-      "description": "Otel Agava — Dighomi'de, Akaki Beliaşvili Caddesi 161'de konforlu bir otel. Otopark, Wi-Fi, aile ve jakuzili odalar, 24/7 resepsiyon.",
+      "title": "Tiflis Dighomi Otel — Ücretsiz Otoparklı | Otel Agava",
+      "description": "Tiflis Dighomi'de ücretsiz otoparklı, 7/24 resepsiyonlu ve 4.8★ puanlı Otel Agava. ABD Büyükelçiliği'ne 800 m; standart, aile ve jakuzili odalar.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Dighomi'de otel, Beliaşvili Caddesi | Otel Agava",
-      "description": "Otel Agava — Dighomi'de, Akaki Beliaşvili Caddesi 161'de konforlu bir otel. Otopark, Wi-Fi, aile ve jakuzili odalar, 24/7 resepsiyon.",
+      "title": "Tiflis Dighomi Otel — Ücretsiz Otoparklı | Otel Agava",
+      "description": "Tiflis Dighomi'de ücretsiz otoparklı, 7/24 resepsiyonlu ve 4.8★ puanlı Otel Agava. ABD Büyükelçiliği'ne 800 m; standart, aile ve jakuzili odalar.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1748,17 +1748,17 @@
   {
     "path": "/tr/jacuzzi-rooms-tbilisi/",
     "lang": "tr",
-    "label": "Tiflis jakuzili otel | Özel jakuzili odalar — Otel Agava",
+    "label": "Tiflis Jakuzili Otel — Özel Jakuzili Süitler | Otel Agava",
     "defaults": {
-      "title": "Tiflis jakuzili otel | Özel jakuzili odalar — Otel Agava",
-      "description": "Hotel Agava'nın Tiflis'teki iki özel jakuzili odasını karşılaştırın: süper süit ve şehir manzaralı 30 m² süit. Her iki oda da iki misafir için tasarlanmıştır.",
+      "title": "Tiflis Jakuzili Otel — Özel Jakuzili Süitler | Otel Agava",
+      "description": "Tiflis'te odanın içinde özel jakuzili 2 süit — çiftler için huzurlu konaklama. Ücretsiz otopark, 4.8★ Google puanı ve doğrudan rezervasyon indirimi.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Tiflis jakuzili otel | Özel jakuzili odalar — Otel Agava",
-      "description": "Hotel Agava'nın Tiflis'teki iki özel jakuzili odasını karşılaştırın: süper süit ve şehir manzaralı 30 m² süit. Her iki oda da iki misafir için tasarlanmıştır.",
+      "title": "Tiflis Jakuzili Otel — Özel Jakuzili Süitler | Otel Agava",
+      "description": "Tiflis'te odanın içinde özel jakuzili 2 süit — çiftler için huzurlu konaklama. Ücretsiz otopark, 4.8★ Google puanı ve doğrudan rezervasyon indirimi.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1766,17 +1766,17 @@
   {
     "path": "/tr/offers/",
     "lang": "tr",
-    "label": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
+    "label": "Uygun Fiyatlı Tiflis Otel Fiyatları ve İndirimler | Agava",
     "defaults": {
-      "title": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
-      "description": "Hotel Agava'nın Tiflis'teki oda fiyatları ve teklifleri: tarihlerinize göre indirimler, fiyata dâhil hizmetler ve rezervasyon koşulları.",
+      "title": "Uygun Fiyatlı Tiflis Otel Fiyatları ve İndirimler | Agava",
+      "description": "Tiflis Otel Agava doğrudan rezervasyon fiyatları ve indirimleri. Komisyonsuz fiyat, ücretsiz avlu otoparkı, Wi-Fi ve 7/24 resepsiyon.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
-      "description": "Hotel Agava'nın Tiflis'teki oda fiyatları ve teklifleri: tarihlerinize göre indirimler, fiyata dâhil hizmetler ve rezervasyon koşulları.",
+      "title": "Uygun Fiyatlı Tiflis Otel Fiyatları ve İndirimler | Agava",
+      "description": "Tiflis Otel Agava doğrudan rezervasyon fiyatları ve indirimleri. Komisyonsuz fiyat, ücretsiz avlu otoparkı, Wi-Fi ve 7/24 resepsiyon.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
       "robots": "index, follow, max-image-preview:large"
     }

@@ -2376,3 +2376,58 @@ body.modal-open { overflow: hidden; }
   }
   .landing-article .la-svc { padding: 22px 20px 6px; }
 }
+
+/* ─── Room detail verified Google reviews ─── */
+.rdp-reviews {
+  padding-block: 40px 8px;
+}
+.rdp-reviews__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 20px;
+}
+.rdp-reviews__head .section-title {
+  margin-bottom: 0;
+  font-size: clamp(20px, 2.6vw, 26px);
+}
+.rdp-reviews__link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gold-dark, #8A6A24);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rdp-reviews__link:hover { color: var(--ink); }
+.rdp-reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.rdp-quote {
+  margin: 0;
+  padding: 20px 22px;
+  background: var(--white, #FFF);
+  border: 1px solid rgba(176, 138, 60, .28);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+.rdp-quote p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.rdp-quote footer {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+@media (max-width: 720px) {
+  .rdp-reviews__grid { grid-template-columns: 1fr; }
+}
