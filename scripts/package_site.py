@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRS = ('assets', 'css', 'js', 'amenities', 'blog', 'business-hotel-tbilisi',
                'family-hotel-tbilisi', 'hotel-dighomi-tbilisi', 'hotel-for-couples-tbilisi',
                'hotel-near-us-embassy-tbilisi', 'jacuzzi-rooms-tbilisi', 'offers',
-               'rooms', 'services', 'en', 'ru', 'tr')
+               'privacy', 'rooms', 'services', 'en', 'ru', 'tr')
 PUBLIC_FILES = ('index.html','admin.html','manage.html','404.html','_headers','_redirects',
                 'favicon.ico','apple-touch-icon.png','site.webmanifest','robots.txt',
                 'sitemap.xml','sitemap.xsl','llms.txt','llms-full.txt','data/seo-pages.json')
