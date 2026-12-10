@@ -12,7 +12,8 @@ https://hotelagava.ge/llms-full.txt
 
 ## Facts
 
-- Address: 161 Akaki Beliashvili Street, Dighomi, Didube district, Tbilisi, Georgia
+- Address: 161 Akaki Beliashvili Street, Dighomi, Didube district, Tbilisi, Georgia (41.781101, 44.783256)
+- Google Maps: https://www.google.com/maps/place/Agava/@41.781101,44.783256,17z/data=!3m1!4b1!4m9!3m8!1s0x40446dc0473bde07:0x8122ac583f9d6918!5m2!4m1!1i2!8m2!3d41.781101!4d44.783256!16s%2Fg%2F11clntz0yv
 - Phone: +995 597 12 12 12 · Email: agavahoteltbilisi@gmail.com
 - Reception: open 24/7, with a person on the desk at night; staff speak English, Russian and Turkish
 - Check-in from 13:00, check-out by 12:00. Early check-in and late check-out are charged
@@ -47,7 +48,7 @@ https://hotelagava.ge/llms-full.txt
 - [Hotel for couples](https://hotelagava.ge/en/hotel-for-couples-tbilisi/)
 - [Hotel for business travellers](https://hotelagava.ge/en/business-hotel-tbilisi/)
 - [Near the US Embassy](https://hotelagava.ge/en/hotel-near-us-embassy-tbilisi/)
-- [Amenities](https://hotelagava.ge/en/amenities/) · [Offers and direct booking](https://hotelagava.ge/en/offers/)
+- [Amenities](https://hotelagava.ge/en/amenities/) · [Offers and direct booking](https://hotelagava.ge/en/offers/) · [Policies and privacy](https://hotelagava.ge/en/privacy/)
 - Services: [parking](https://hotelagava.ge/en/services/parking/) · [Wi-Fi](https://hotelagava.ge/en/services/wifi/) · [reception](https://hotelagava.ge/en/services/reception/) · [breakfast](https://hotelagava.ge/en/services/breakfast/) · [transfer](https://hotelagava.ge/en/services/transfer/) · [laundry](https://hotelagava.ge/en/services/laundry/)
 
 ## Languages

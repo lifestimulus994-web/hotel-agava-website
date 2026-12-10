@@ -207,6 +207,21 @@ def short_title(title, hotel, limit=70):
     return cut + suffix
 
 
+SITE_NAMES = {"ka": "სასტუმრო აგავა — Hotel Agava", "en": "Hotel Agava — Tbilisi",
+              "ru": "Отель Агава — Тбилиси", "tr": "Otel Agava — Tiflis"}
+
+
+def footer(lang):
+    """Reuse the site footer from this edition's /blog/ index so generated
+    posts carry the same footer links (rooms, landing pages, privacy)."""
+    f = os.path.join(ROOT, prefix(lang).lstrip("/"), "blog", "index.html")
+    try:
+        m = re.search(r'\n  <footer class="footer">.*?</footer>', Path(f).read_text(encoding="utf-8"), re.S)
+        return m.group(0) if m else ""
+    except OSError:
+        return ""
+
+
 def page(p, lang="ka", others=()):
     ui, base = UI[lang], prefix(lang)
     slug = p["slug"]
@@ -243,7 +258,7 @@ def page(p, lang="ka", others=()):
     # the cover is the largest thing above the fold on a post page, so it
     # is the LCP element — it gets priority, never lazy
     cover_img = (f'\n      <img class="blog-article__cover" src="{E(cover)}" alt="{E(title)}"'
-                 f' fetchpriority="high">' if p.get("cover_url") else "")
+                 f' fetchpriority="high" width="1600" height="1000">' if p.get("cover_url") else "")
 
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -256,6 +271,7 @@ def page(p, lang="ka", others=()):
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#b8935a">
   <link rel="canonical" href="{url}">{alternates}
+  <meta property="og:site_name" content="{SITE_NAMES[lang]}">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{E(title)}">
   <meta property="og:description" content="{E(desc)}">
@@ -287,7 +303,7 @@ def page(p, lang="ka", others=()):
       <div class="lang-switch" id="langSwitch" aria-label="ენა / Language / Язык / Dil">
         {switcher}
       </div>
-      <a class="btn btn--gold navbar__cta" href="{base}/rooms/">{ui['book']}</a>
+      <a class="btn btn--gold navbar__cta" href="{base}/#book">{ui['book']}</a>
     </div>
   </header>
 
@@ -302,6 +318,7 @@ def page(p, lang="ka", others=()):
       <a class="rdp-back" href="{base}/blog/">{ui['back']}</a>
     </div>
   </main>
+{footer(lang)}
 
   <script defer src="/js/ga.js?v={VER}"></script>
   <script defer src="/js/track.js?v={VER}"></script>
@@ -318,7 +335,7 @@ def card(p, first=False, lang="ka"):
     base, ui = prefix(lang), UI[lang]
     slug, title = p["slug"], p["title"]
     loading = 'loading="eager" fetchpriority="high"' if first else 'loading="lazy"'
-    img = (f'<div class="blog-card__img"><img src="{E(p["cover_url"])}" alt="{E(title)}" {loading}></div>'
+    img = (f'<div class="blog-card__img"><img src="{E(p["cover_url"])}" alt="{E(title)}" width="1600" height="1000" {loading}></div>'
            if p.get("cover_url") else "")
     ex = f'<p>{E(p["excerpt"])}</p>' if p.get("excerpt") else ""
     return (f'<a class="blog-card" href="{base}/blog/{slug}/">{img}'

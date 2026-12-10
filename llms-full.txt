@@ -1,12 +1,12 @@
 # Hotel Agava — full reference
 
-> Every fact the site states about the hotel, generated from the English pages on 2026-12-09.
+> Every fact the site states about the hotel, generated from the English pages on 2026-12-10.
 > Georgian: https://hotelagava.ge/ · Russian: /ru/ · Turkish: /tr/
 > Prices are in Georgian lari (GEL, ₾) and are per room per night unless noted.
 
 ## Hotel Agava in Tbilisi
 https://hotelagava.ge/en/
-Stay at Hotel Agava in Dighomi, Tbilisi: standard and family rooms, jacuzzi suites, Wi-Fi and parking. Check availability and book directly at Beliashvili 161.
+Rated 4.8★ on Google. Standard, family &amp; private in-room jacuzzi suites at 161 Beliashvili St, 800m from US Embassy. Free gated parking, Wi-Fi &amp; 24/7 reception.
 - The hotel: 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
 - Rooms: 145–400 GEL per night
 - Free: Wi-Fi · parking in the courtyard, 11 spaces · a lift to all four floors · reception open 24 hours
@@ -23,7 +23,7 @@ Q&A:
 
 ## Comfortable hotel rooms in Tbilisi
 https://hotelagava.ge/en/rooms/
-Explore the comfortable rooms at Hotel Agava in Tbilisi — standard, family and jacuzzi suites for 2–5 guests. See what is included and book direct.
+Compare all 8 room types at Hotel Agava Tbilisi (4.8★): standard, family rooms (3–5 guests) &amp; private jacuzzi suites. Free parking, 24h free cancel.
 
 Q&A:
 - How many rooms does the hotel have? — Hotel Agava has 21 rooms — standard rooms, lux and superlux, two jacuzzi suites and family rooms for 3–5 guests.
@@ -230,7 +230,7 @@ Q&A:
 
 ## Hotel in Dighomi — Hotel Agava
 https://hotelagava.ge/en/hotel-dighomi-tbilisi/
-Hotel Agava — a comfortable hotel in Dighomi, at 161 Akaki Beliashvili Street. Parking, Wi-Fi, family and jacuzzi rooms, 24/7 reception.
+4.8★ hotel in Dighomi at 161 Beliashvili St, 800m from US Embassy. 21 rooms (family &amp; jacuzzi suites), free yard parking, Wi-Fi &amp; 24/7 reception.
 - The hotel: 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
 - Distances: US Embassy about 800 m (10-15 minutes on foot) · Sarajishvili metro about 2.2 km · airport about 23 km · city centre 20-30 minutes by car
 - Rooms: 145–400 GEL per night
@@ -279,7 +279,7 @@ Q&A:
 
 ## Jacuzzi rooms in Tbilisi
 https://hotelagava.ge/en/jacuzzi-rooms-tbilisi/
-Compare two private jacuzzi rooms at Hotel Agava in Tbilisi: the super suite and the 30 m² suite with a city view. Both rooms accommodate two guests.
+2 private in-room jacuzzi suites in Tbilisi (4.8★): King bed or 30 m² city-view suite. No shared spa, free parking &amp; 24/7 reception. Book direct.
 - Rooms: super suite with jacuzzi — King bed, 400 GEL · jacuzzi suite — 30 m², city view, 300 GEL
 - The hotel: the jacuzzi is inside the room; there is no shared spa area · 21 rooms in 8 types · Dighomi, 161 Akaki Beliashvili St · 4.8 on Google
 - Distances: US Embassy about 800 m (10-15 minutes on foot) · Sarajishvili metro about 2.2 km · airport about 23 km · city centre 20-30 minutes by car
@@ -317,6 +317,10 @@ Q&A:
 - What time are check-in and check-out? — Check-in from 13:00, check-out by 12:00. Early check-in and late check-out are charged.
 - How much is laundry? — 10 GEL per item, ready in 12 hours.
 - Do children cost extra? — No. The price is per room, not per person — what matters is that the number of guests does not exceed the room's capacity. Breakfast is ordered separately, at 30 GEL per guest.
+
+## Hotel Policies & Privacy Notice
+https://hotelagava.ge/en/privacy/
+Booking rules, 24-hour free cancellation, cash-only payment policy, house rules and guest privacy notice for Hotel Agava (161 Beliashvili St, Tbilisi).
 
 ## Hotel breakfast — the buffet
 https://hotelagava.ge/en/services/breakfast/
