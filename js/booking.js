@@ -50,6 +50,36 @@
   /* room_types from DB merged by slug: {id, base_price, max_guests, ...} */
   var DB = { loaded: false, bySlug: {}, byId: {} };
 
+  function tr(s) {
+    return window.AGAVA_T ? window.AGAVA_T(s) : s;
+  }
+
+  function effectivePrice(rt) {
+    var base = Number(rt && rt.base_price);
+    var sale = rt && rt.sale_active && rt.sale_price != null ? Number(rt.sale_price) : 0;
+    if (!(sale > 0) || sale >= base) sale = 0;
+    return { base: base, sale: sale, pay: sale || base };
+  }
+
+  function rpcWithRetry(fnName, params) {
+    return sb.rpc(fnName, params).then(function (res) {
+      if (res && res.error && !/no availability/i.test(res.error.message || "")) {
+        return new Promise(function (resolve) {
+          window.setTimeout(function () {
+            sb.rpc(fnName, params).then(resolve, function (err) { resolve({ error: err || new Error("network") }); });
+          }, 600);
+        });
+      }
+      return res;
+    }, function (err) {
+      return new Promise(function (resolve) {
+        window.setTimeout(function () {
+          sb.rpc(fnName, params).then(resolve, function (err2) { resolve({ error: err2 || err || new Error("network") }); });
+        }, 600);
+      });
+    });
+  }
+
   function loadRoomTypes() {
     if (!sb) return Promise.resolve();
     return sb.from("room_types")
@@ -60,19 +90,29 @@
       res.data.forEach(function (rt) {
         DB.bySlug[rt.slug] = rt;
         DB.byId[rt.id] = rt;
+        var p = effectivePrice(rt);
         var room = roomBySlug[rt.slug];
-        if (room) room.price = Number(rt.base_price);
-        /* refresh card price + visibility */
+        if (room) {
+          room.price = p.base;
+          room.salePrice = p.sale;
+        }
+        /* refresh card price + visibility without clobbering standing/dated sales from prices.js */
         var tile = document.querySelector('[data-room-slug="' + rt.slug + '"]');
         if (tile) {
           var priceEl = tile.querySelector(".room-tile__price");
-          if (priceEl) priceEl.innerHTML = Number(rt.base_price) + " ₾<span>/ღამე</span>";
+          if (priceEl && !tile.hasAttribute("data-prices-applied") && !priceEl.querySelector("[data-price]")) {
+            var fig = p.sale
+              ? '<s class="price-was">' + p.base + '</s> <span class="price-now">' + p.sale + '</span>'
+              : String(p.base);
+            priceEl.innerHTML = fig + ' ₾<span>' + tr("/ღამე") + '</span>';
+            tile.classList.toggle("is-on-sale", !!p.sale);
+          }
           tile.style.display = rt.visible ? "" : "none";
         }
       });
       refreshPublicViews();
       if (qbForm) updateQbTotal();
-    });
+    }, function () {});
   }
 
   function refreshPublicViews() {
@@ -226,6 +266,10 @@
   var bwGuests = document.getElementById("bwGuests");
   bwIn.min = todayISO();
   bwOut.min = todayISO();
+  bwIn.addEventListener("change", function () {
+    if (bwOut.value && bwOut.value <= bwIn.value) bwOut.value = "";
+    bwOut.min = bwIn.value || todayISO();
+  });
 
   function showPane(key) {
     Object.keys(panes).forEach(function (k) { panes[k].hidden = (k !== String(key)); });
@@ -237,12 +281,35 @@
     });
   }
 
+  function updatePrefNotice(preferSlug) {
+    var step1 = panes[1];
+    if (!step1) return;
+    var el = document.getElementById("bwPrefRoom");
+    var room = preferSlug && roomBySlug[preferSlug];
+    if (!room) {
+      if (el) el.hidden = true;
+      return;
+    }
+    if (!el) {
+      el = document.createElement("p");
+      el.id = "bwPrefRoom";
+      el.className = "bw-pref-notice";
+      step1.insertBefore(el, step1.firstChild);
+    }
+    el.hidden = false;
+    el.innerHTML = esc(tr("არჩეული ნომერი:")) + " <strong>" + esc(tr(room.name)) + "</strong>";
+  }
+
   function openWizard(preferSlug) {
     state.preferSlug = preferSlug || null;
     state.breakfast = false;
+    updatePrefNotice(state.preferSlug);
     showPane(1);
     document.getElementById("bwStatus1").textContent = "";
     openModal(bookingModal);
+    if (window.agavaTrack) {
+      window.agavaTrack("booking_wizard_open", { room_slug: state.preferSlug || "" });
+    }
   }
 
   /* Step 1 → availability */
@@ -262,11 +329,18 @@
 
     status.textContent = "მოწმდება ხელმისაწვდომობა…";
     status.className = "form-status";
-    sb.rpc("check_availability", { p_in: ci, p_out: co }).then(function (res) {
-      if (res.error) { offlineFallback(status); return; }
+    rpcWithRetry("check_availability", { p_in: ci, p_out: co }).then(function (res) {
+      if (!res || res.error) { offlineFallback(status); return; }
       status.textContent = "";
       state.avail = {};
       (res.data || []).forEach(function (row) { state.avail[row.slug] = row; });
+      if (window.agavaTrack) {
+        window.agavaTrack("booking_dates_checked", {
+          nights: nightsBetween(ci, co),
+          guests: state.guests,
+          preferred_room: state.preferSlug || ""
+        });
+      }
       renderRooms(state.avail);
       showPane(2);
     });
@@ -283,7 +357,16 @@
     wrap.innerHTML = "";
     var shown = 0;
 
-    ROOMS.forEach(function (room) {
+    var ordered = ROOMS.slice();
+    if (state.preferSlug) {
+      ordered.sort(function (a, b) {
+        if (a.slug === state.preferSlug) return -1;
+        if (b.slug === state.preferSlug) return 1;
+        return 0;
+      });
+    }
+
+    ordered.forEach(function (room) {
       var dbrt = DB.bySlug[room.slug];
       var maxGuests = dbrt ? dbrt.max_guests : parseInt((room.specs[1] || {}).text, 10) || 2;
       if (maxGuests < state.guests) return;
@@ -291,15 +374,17 @@
 
       var a = avail ? avail[room.slug] : null;
       var free = a ? a.available : null;
-      var total = a ? Number(a.total_price) : room.price * nights;
+      var fallbackNightly = room.salePrice && room.salePrice < room.price ? room.salePrice : room.price;
+      var total = a ? Number(a.total_price) : fallbackNightly * nights;
       var soldOut = avail && (!a || free < 1);
+      var isPref = state.preferSlug === room.slug && !soldOut;
 
       var el = document.createElement("div");
-      el.className = "bw-room" + (soldOut ? " is-soldout" : "") +
-        (state.preferSlug === room.slug && !soldOut ? " is-preferred" : "");
+      el.className = "bw-room" + (soldOut ? " is-soldout" : "") + (isPref ? " is-preferred" : "");
       el.innerHTML =
         '<img ' + thumbAttrs(room.images[0], "120px") + ' alt="" loading="lazy">' +
         '<div class="bw-room__info">' +
+          (isPref ? '<span class="bw-room__pref-tag">' + esc(tr("თქვენი არჩეული ნომერი")) + '</span>' : "") +
           "<h4>" + esc(room.name) + "</h4>" +
           '<p class="bw-room__meta">' + Math.round(total / nights) + " ₾/ღამე · " + nights + " ღამე" +
             (free !== null && free > 0 && free <= 2 ? ' · <span class="bw-room__left">დარჩა ' + free + '</span>' : "") +
@@ -334,8 +419,11 @@
       roomTypeId: a ? a.room_type_id : (DB.bySlug[slug] ? DB.bySlug[slug].id : null),
       name: room.name,
       nights: nights,
-      total: a ? Number(a.total_price) : room.price * nights
+      total: a ? Number(a.total_price) : (room.salePrice && room.salePrice < room.price ? room.salePrice : room.price) * nights
     };
+    if (window.agavaTrack) {
+      window.agavaTrack("booking_room_picked", { room_slug: slug, nights: nights, value: state.chosen.total, currency: "GEL" });
+    }
     initBreakfastUI();
     renderSummary("bwSummary");
     document.getElementById("bwStatus3").textContent = "";
@@ -354,7 +442,7 @@
         ? '<div class="bw-summary__row"><span>საუზმე (' + state.guests + " × " + c.nights + ")</span><span>+" + bfCost + " ₾</span></div>"
         : "") +
       '<div class="bw-summary__row bw-summary__total"><span>ჯამური ღირებულება</span><span>' + total + " ₾</span></div>" +
-      '<div class="bw-summary__note">გადახდა — ადგილზე, სასტუმროში. უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.</div>';
+      '<div class="bw-summary__note">გადახდა ადგილზე, მხოლოდ ნაღდი ფულით (ბარათები არ მიიღება) · წინასწარი გადახდა არ არის · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.</div>';
   }
 
   /* back buttons */
@@ -397,7 +485,7 @@
     status.textContent = "იგზავნება…";
     status.className = "form-status";
 
-    sb.rpc("create_booking", {
+    rpcWithRetry("create_booking", {
       p_room_type_id: state.chosen.roomTypeId,
       p_in: state.checkIn,
       p_out: state.checkOut,
@@ -409,8 +497,8 @@
       p_breakfast: state.breakfast
     }).then(function (res) {
       btn.disabled = false;
-      if (res.error) {
-        if (/no availability/.test(res.error.message)) {
+      if (!res || res.error) {
+        if (res && res.error && /no availability/.test(res.error.message || "")) {
           status.textContent = "სამწუხაროდ, ეს ოთახი ახლახან დაიკავეს — სცადეთ სხვა თარიღები.";
           status.className = "form-status is-error";
         } else {
@@ -441,7 +529,10 @@
     if (!room) return;
     var dbrt = DB.bySlug[slug] || {};
     var amen = dbrt.amenities || ["Wi-Fi", "TV", "კონდიციონერი", "აბაზანა"];
-    var price = dbrt.base_price ? Number(dbrt.base_price) : room.price;
+    var p = dbrt.base_price ? effectivePrice(dbrt) : { base: room.price, sale: room.salePrice && room.salePrice < room.price ? room.salePrice : 0 };
+    var priceHtml = p.sale
+      ? '<s class="price-was">' + p.base + '</s> <span class="price-now">' + p.sale + '</span>'
+      : String(p.base);
 
     var thumbs = room.images.map(function (src, i) {
       return '<button type="button" class="room-detail__thumb' + (i === 0 ? " is-active" : "") +
@@ -456,14 +547,14 @@
       '<div class="room-detail__body">' +
         '<span class="room-detail__badge">' + esc(room.badge) + "</span>" +
         '<h3 id="rmTitle">' + esc(room.name) + "</h3>" +
-        '<p class="room-detail__price">' + price + ' ₾ <span>/ღამე</span> · <span class="muted">' + esc(room.count) + "</span></p>" +
+        '<p class="room-detail__price">' + priceHtml + ' ₾ <span>/ღამე</span> · <span class="muted">' + esc(room.count) + "</span></p>" +
         '<ul class="room-detail__specs">' +
           room.specs.map(function (s) { return "<li>" + esc(s.text) + "</li>"; }).join("") +
         "</ul>" +
         '<div class="room-detail__amenities">' +
           amen.map(function (a) { return "<span>" + esc(a) + "</span>"; }).join("") +
         "</div>" +
-        '<p class="room-detail__policy">გადახდა ადგილზე · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00</p>' +
+        '<p class="room-detail__policy">გადახდა ადგილზე (მხოლოდ ნაღდი) · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00</p>' +
         '<div class="room-detail__actions">' +
           '<button type="button" class="btn btn--gold" data-room="' + slug + '">დაჯავშნა</button>' +
           '<a class="btn btn--dark" href="' + waLink("გამარჯობა! მაინტერესებს: " + room.name) + '" target="_blank" rel="noopener">WhatsApp</a>' +
@@ -637,17 +728,25 @@
     status.textContent = "იგზავნება…";
     status.className = "form-status";
 
-    sb.rpc("create_booking", {
-      p_room_type_id: dbrt ? dbrt.id : null,
-      p_in: ci, p_out: co, p_guests: guests,
-      p_name: fullName, p_phone: phone,
-      p_email: email || null, p_comment: comment || null
+    var ensureRoomId = dbrt && dbrt.id ? Promise.resolve(dbrt.id) : loadRoomTypes().then(function () {
+      return DB.bySlug[slug] ? DB.bySlug[slug].id : null;
+    });
+
+    ensureRoomId.then(function (roomTypeId) {
+      return rpcWithRetry("create_booking", {
+        p_room_type_id: roomTypeId,
+        p_in: ci, p_out: co, p_guests: guests,
+        p_name: fullName, p_phone: phone,
+        p_email: email || null, p_comment: comment || null
+      });
     }).then(function (res) {
       btn.disabled = false;
-      if (res.error) {
-        err(/no availability/.test(res.error.message)
-          ? "ამ თარიღებზე ეს ოთახი დაკავებულია — სცადეთ სხვა თარიღები."
-          : "შეცდომა — სცადეთ თავიდან ან მოგვწერეთ WhatsApp-ზე.");
+      if (!res || res.error) {
+        if (res && res.error && /no availability/.test(res.error.message || "")) {
+          err("ამ თარიღებზე ეს ოთახი დაკავებულია — სცადეთ სხვა თარიღები.");
+        } else {
+          offlineFallback(status);
+        }
         return;
       }
       if (window.agavaTrackBooking) window.agavaTrackBooking(res.data, {
@@ -667,5 +766,20 @@
       success.hidden = false;
     });
   });
+
+  /* ═══════════ DEEP-LINK BOOKING (#book or #book=<slug>) ═══════════ */
+  function openWizardFromHash() {
+    var loc = window.location;
+    if (!loc || !loc.hash) return;
+    var m = loc.hash.match(/^#book(?:=([a-z0-9-]+))?$/i);
+    if (!m) return;
+    var slug = m[1] && roomBySlug[m[1]] ? m[1] : null;
+    openWizard(slug);
+    if (window.history && window.history.replaceState) {
+      try { window.history.replaceState(null, "", loc.pathname + loc.search); } catch (e) {}
+    }
+  }
+  if (window.addEventListener) window.addEventListener("hashchange", openWizardFromHash);
+  openWizardFromHash();
 
 })();

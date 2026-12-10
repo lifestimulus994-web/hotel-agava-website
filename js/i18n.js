@@ -72,7 +72,8 @@
     "კონტაქტი": "İletişim",
 
     /* hero */
-    "ხუთვარსკვლავიანი კომფორტი": "Beş yıldızlı konfor",
+    "სამვარსკვლავიანი კომფორტი": "Üç yıldızlı konfor",
+    "ხუთვარსკვლავიანი კომფორტი": "Üç yıldızlı konfor",
     "მოგესალმებით აგავაში": "Agava'ya hoş geldiniz",
     "მოგესალმებით": "Hoş geldiniz",
     "კომფორტი, ელეგანტურობა და ქართული სტუმართმოყვარეობა თბილისში — თქვენი სრულყოფილი დასვენებისთვის":
@@ -134,7 +135,7 @@
     "რას ამბობენ სტუმრები": "Misafirler ne diyor",
     "სტუმრების შეფასებები": "Misafir Değerlendirmeleri",
     "შესანიშნავი": "Mükemmel",
-    "5 ქულიდან · 401 შეფასება · Google": "5 üzerinden · 401 değerlendirme · Google",
+    "5 ქულიდან · 405 შეფასება · Google": "5 üzerinden · 405 değerlendirme · Google",
     "პერსონალი": "Personel",
     "სისუფთავე": "Temizlik",
     "კომფორტი": "Konfor",
@@ -164,8 +165,8 @@
     "შესვლა (Check-in) — 13:00-დან, გასვლა (Check-out) — 12:00-მდე. ადრეული შესვლა ან გვიანი გასვლა შესაძლებელია წინასწარი შეთანხმებით, თავისუფალი ნომრების არსებობის შემთხვევაში.":
       "Giriş 13:00'ten itibaren, çıkış 12:00'ye kadar. Erken giriş veya geç çıkış, uygunluğa göre önceden anlaşmayla mümkündür.",
     "როგორ ხდება გადახდა?": "Ödeme nasıl yapılır?",
-    "გადახდა ხდება ადგილზე, სასტუმროში — ნაღდი ანგარიშსწორებით ან ბარათით. ონლაინ დაჯავშნისას წინასწარი გადახდა საჭირო არ არის.":
-      "Ödeme otelde yerinde yapılır — nakit veya kartla. Online rezervasyon için ön ödeme gerekmez.",
+    "ანგარიშსწორება ხდება ადგილზე, სასტუმროში, მხოლოდ ნაღდი ფულით — საბანკო ბარათებს არ ვიღებთ. ონლაინ დაჯავშნისას წინასწარი გადახდა საჭირო არ არის.":
+      "Ödeme otelde yerinde yalnızca nakit olarak yapılır — banka kartı kabul edilmez. Online rezervasyon için ön ödeme gerekmez.",
     "როგორია გაუქმების პირობები?": "İptal koşulları nelerdir?",
     "ჯავშნის უფასოდ გაუქმება შესაძლებელია ჩამოსვლამდე 24 საათით ადრე — დაგვირეკეთ ან მოგვწერეთ WhatsApp-ზე ჯავშნის ნომრის მითითებით.":
       "Rezervasyon, gelişten 24 saat öncesine kadar ücretsiz iptal edilebilir — bizi arayın veya rezervasyon numaranızla WhatsApp'tan yazın.",
@@ -228,7 +229,11 @@
     "მოწმდება ხელმისაწვდომობა…": "Uygunluk kontrol ediliyor…",
     "იგზავნება…": "Gönderiliyor…",
     "ჯამური ღირებულება": "Toplam tutar",
-    "გადახდა — ადგილზე, სასტუმროში. უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.": "Ödeme otelde yerinde. Gelişten 24 saat öncesine kadar ücretsiz iptal.",
+    "არჩეული ნომერი:": "Seçilen oda:",
+    "თქვენი არჩეული ნომერი": "Seçtiğiniz oda",
+    "გადახდა ადგილზე, მხოლოდ ნაღდი ფულით (ბარათები არ მიიღება) · წინასწარი გადახდა არ არის · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.":
+      "Ödeme otelde yalnızca nakit (kart kabul edilmez) · Ön ödeme yok · Gelişten 24 saat öncesine kadar ücretsiz iptal.",
+    "გადახდა — ადგილზე, სასტუმროში. უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.": "Ödeme otelde yalnızca nakit (kart kabul edilmez). Gelişten 24 saat öncesine kadar ücretsiz iptal.",
     "ამ თარიღებზე დაკავებულია": "Bu tarihlerde dolu",
     "არჩევა": "Seç",
     "ხელმისაწვდომობა დადასტურდება ოპერატორის მიერ.": "Uygunluk operatörümüz tarafından onaylanacaktır.",
@@ -248,6 +253,20 @@
     "ჯავშნის დეტალები გაიგზავნა WhatsApp-ით — დაასრულეთ იქ.": "Rezervasyon detayları WhatsApp ile gönderildi — orada tamamlayın.",
 
     /* room cards / detail */
+    "სტანდარტული ოთახი პანორამული ჭერით": "Panoramik tavanlı standart oda",
+    "ლუქსი ოთახი ბაროკოს სტილში, პანორამული ჭერით": "Panoramik tavanlı barok tarzı lüks oda",
+    "სუპერლუქსი ბაროკოს სტილის ინტერიერით": "Barok iç mekânlı süper lüks oda",
+    "საოჯახო ოთახი სამ სტუმარზე": "Üç misafir için aile odası",
+    "საოჯახო ოთახი ოთხ სტუმარზე": "Dört misafir için aile odası",
+    "ორ ოთახიანი ლუქსი პანორამული ჭერით": "Panoramik tavanlı iki odalı süit",
+    "ლუქსი ჯაკუზით ქალაქის ხედით": "Şehir manzaralı jakuzili süit",
+    "სუპერ ლუქსი ჯაკუზით, ოქროსფერი ინტერიერი": "Altın rengi iç mekânlı jakuzili süper süit",
+    "სასტუმრო აგავას სასადილო და ლობი — საუზმის სივრცე": "Otel Agava yemek alanı ve lobi — kahvaltı salonu",
+    "საუზმის დარბაზი": "Kahvaltı salonu",
+    "სასტუმრო აგავას გადახურული ეზოს ტერასა": "Otel Agava kapalı avlu terası",
+    "ეზოს ტერასა": "Avlu terası",
+    "სუპერ ლუქსი პირადი ჯაკუზით — სასტუმრო აგავა": "Özel jakuzili süper süit — Otel Agava",
+    "სასტუმრო აგავას შენობა დიღომში": "Dighomi'deki Otel Agava binası",
     "სტანდარტული ოთახი — 2 სტუმარზე": "Standart Oda — 2 misafir",
     "ლუქსი — 2 სტუმარზე": "Lüks Oda — 2 misafir",
     "სუპერლუქსი — 2 სტუმარზე": "Süper Lüks — 2 misafir",
@@ -283,8 +302,10 @@
     "მაცივარი": "Buzdolabı",
     "აბაზანა": "Banyo",
     "პანორამული ჭერი": "Panoramik tavan",
+    "გადახდა ადგილზე (მხოლოდ ნაღდი) · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00":
+      "Ödeme otelde (yalnızca nakit) · 24 saat öncesine kadar ücretsiz iptal · Giriş 13:00, çıkış 12:00",
     "გადახდა ადგილზე · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00":
-      "Ödeme yerinde · Gelişten 24 saat öncesine kadar ücretsiz iptal · Giriş 13:00, çıkış 12:00",
+      "Ödeme otelde (yalnızca nakit) · Gelişten 24 saat öncesine kadar ücretsiz iptal · Giriş 13:00, çıkış 12:00",
 
     /* CTA tile */
     "ვერ იპოვეთ სასურველი ოთახი?": "Aradığınız odayı bulamadınız mı?",
@@ -400,7 +421,7 @@
     "რას ამბობენ სტუმრები": ["What guests say", "Что говорят гости"],
     "სტუმრების შეფასებები": ["Guest Reviews", "Отзывы гостей"],
     "შესანიშნავი": ["Excellent", "Превосходно"],
-    "5 ქულიდან · 401 შეფასება · Google": ["out of 5 · 401 reviews · Google", "из 5 · 401 отзыв · Google"],
+    "5 ქულიდან · 405 შეფასება · Google": ["out of 5 · 405 reviews · Google", "из 5 · 405 отзывов · Google"],
     "პერსონალი": ["Staff", "Персонал"],
     "სისუფთავე": ["Cleanliness", "Чистота"],
     "კომფორტი": ["Comfort", "Комфорт"],
@@ -434,9 +455,9 @@
       ["Check-in from 13:00, check-out by 12:00. Early check-in or late check-out is possible by prior arrangement, subject to availability.",
        "Заезд с 13:00, выезд до 12:00. Ранний заезд или поздний выезд возможны по предварительной договорённости, при наличии возможности."],
     "როგორ ხდება გადახდა?": ["How do I pay?", "Как происходит оплата?"],
-    "გადახდა ხდება ადგილზე, სასტუმროში — ნაღდი ანგარიშსწორებით ან ბარათით. ონლაინ დაჯავშნისას წინასწარი გადახდა საჭირო არ არის.":
-      ["Payment is made on site at the hotel — in cash or by card. No prepayment is required for online booking.",
-       "Оплата производится на месте в отеле — наличными или картой. Предоплата за онлайн-бронирование не требуется."],
+    "ანგარიშსწორება ხდება ადგილზე, სასტუმროში, მხოლოდ ნაღდი ფულით — საბანკო ბარათებს არ ვიღებთ. ონლაინ დაჯავშნისას წინასწარი გადახდა საჭირო არ არის.":
+      ["Payment is made on site at the hotel — in cash only (bank cards are not accepted). No prepayment is required for online booking.",
+       "Оплата производится на месте в отеле — только наличными (банковские карты не принимаются). Предоплата за онлайн-бронирование не требуется."],
     "როგორია გაუქმების პირობები?": ["What is the cancellation policy?", "Каковы условия отмены?"],
     "ჯავშნის უფასოდ გაუქმება შესაძლებელია ჩამოსვლამდე 24 საათით ადრე — დაგვირეკეთ ან მოგვწერეთ WhatsApp-ზე ჯავშნის ნომრის მითითებით.":
       ["Free cancellation up to 24 hours before arrival — call us or message us on WhatsApp with your booking number.",
@@ -502,7 +523,14 @@
     "მოწმდება ხელმისაწვდომობა…": ["Checking availability…", "Проверяем доступность…"],
     "იგზავნება…": ["Sending…", "Отправляется…"],
     "ჯამური ღირებულება": ["Total price", "Итоговая стоимость"],
-    "გადახდა — ადგილზე, სასტუმროში. უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.": ["Payment on site at the hotel. Free cancellation up to 24h before arrival.", "Оплата на месте в отеле. Бесплатная отмена за 24 ч до заезда."],
+    "არჩეული ნომერი:": ["Selected room:", "Выбранный номер:"],
+    "თქვენი არჩეული ნომერი": ["Your selected room", "Ваш выбранный номер"],
+    "გადახდა ადგილზე, მხოლოდ ნაღდი ფულით (ბარათები არ მიიღება) · წინასწარი გადახდა არ არის · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.":
+      ["Payment on site, cash only (cards not accepted) · No prepayment · Free cancellation up to 24h before arrival.",
+       "Оплата на месте, только наличными (карты не принимаются) · Без предоплаты · Бесплатная отмена за 24 ч до заезда."],
+    "გადახდა — ადგილზე, სასტუმროში. უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე.":
+      ["Payment on site, cash only (cards not accepted). Free cancellation up to 24h before arrival.",
+       "Оплата на месте, только наличными (карты не принимаются). Бесплатная отмена за 24 ч до заезда."],
     "ამ თარიღებზე დაკავებულია": ["Not available for these dates", "Занято на эти даты"],
     "არჩევა": ["Select", "Выбрать"],
     "ხელმისაწვდომობა დადასტურდება ოპერატორის მიერ.": ["Availability will be confirmed by our operator.", "Доступность подтвердит наш оператор."],
@@ -522,6 +550,20 @@
     "ჯავშნის დეტალები გაიგზავნა WhatsApp-ით — დაასრულეთ იქ.": ["Booking details were sent via WhatsApp — finish there.", "Детали брони отправлены в WhatsApp — завершите бронирование там."],
 
     /* room cards / detail */
+    "სტანდარტული ოთახი პანორამული ჭერით": ["Standard room with panoramic ceiling", "Стандартный номер с панорамным потолком"],
+    "ლუქსი ოთახი ბაროკოს სტილში, პანორამული ჭერით": ["Deluxe room in baroque style with panoramic ceiling", "Люкс в стиле барокко с панорамным потолком"],
+    "სუპერლუქსი ბაროკოს სტილის ინტერიერით": ["Superior suite with baroque interior", "Суперлюкс с интерьером в стиле барокко"],
+    "საოჯახო ოთახი სამ სტუმარზე": ["Family room for three guests", "Семейный номер на троих гостей"],
+    "საოჯახო ოთახი ოთხ სტუმარზე": ["Family room for four guests", "Семейный номер на четверых гостей"],
+    "ორ ოთახიანი ლუქსი პანორამული ჭერით": ["Two-room suite with panoramic ceiling", "Двухкомнатный люкс с панорамным потолком"],
+    "ლუქსი ჯაკუზით ქალაქის ხედით": ["Jacuzzi suite with city view", "Люкс с джакузи и видом на город"],
+    "სუპერ ლუქსი ჯაკუზით, ოქროსფერი ინტერიერი": ["Super suite with jacuzzi, golden interior", "Суперлюкс с джакузи, золотой интерьер"],
+    "სასტუმრო აგავას სასადილო და ლობი — საუზმის სივრცე": ["Hotel Agava dining lounge and lobby — breakfast area", "Обеденная зона и лобби отеля Агава — зал для завтраков"],
+    "საუზმის დარბაზი": ["Breakfast lounge", "Зал для завтраков"],
+    "სასტუმრო აგავას გადახურული ეზოს ტერასა": ["Hotel Agava covered courtyard terrace", "Крытая терраса во дворе отеля Агава"],
+    "ეზოს ტერასა": ["Courtyard terrace", "Терраса во дворе"],
+    "სუპერ ლუქსი პირადი ჯაკუზით — სასტუმრო აგავა": ["Super suite with private jacuzzi — Hotel Agava", "Суперлюкс с личным джакузи — Отель Агава"],
+    "სასტუმრო აგავას შენობა დიღომში": ["Hotel Agava building in Dighomi", "Здание отеля Агава в Дигоми"],
     "სტანდარტული ოთახი — 2 სტუმარზე": ["Standard Room — 2 guests", "Стандартный номер — 2 гостя"],
     "ლუქსი — 2 სტუმარზე": ["Deluxe Room — 2 guests", "Люкс — 2 гостя"],
     "სუპერლუქსი — 2 სტუმარზე": ["Superior Suite — 2 guests", "Суперлюкс — 2 гостя"],
@@ -557,9 +599,12 @@
     "მაცივარი": ["Fridge", "Холодильник"],
     "აბაზანა": ["Bathroom", "Ванная"],
     "პანორამული ჭერი": ["Panoramic ceiling", "Панорамный потолок"],
+    "გადახდა ადგილზე (მხოლოდ ნაღდი) · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00":
+      ["Payment on site (cash only) · Free cancellation up to 24h before arrival · Check-in 13:00, check-out 12:00",
+       "Оплата на месте (только наличными) · Бесплатная отмена за 24 ч до заезда · Заезд 13:00, выезд 12:00"],
     "გადახდა ადგილზე · უფასო გაუქმება ჩამოსვლამდე 24 სთ-ით ადრე · შესვლა 13:00, გასვლა 12:00":
-      ["Payment on site · Free cancellation up to 24h before arrival · Check-in 13:00, check-out 12:00",
-       "Оплата на месте · Бесплатная отмена за 24 ч до заезда · Заезд 13:00, выезд 12:00"],
+      ["Payment on site (cash only) · Free cancellation up to 24h before arrival · Check-in 13:00, check-out 12:00",
+       "Оплата на месте (только наличными) · Бесплатная отмена за 24 ч до заезда · Заезд 13:00, выезд 12:00"],
 
     /* CTA tile */
     "ვერ იპოვეთ სასურველი ოთახი?": ["Can't find the right room?", "Не нашли подходящий номер?"],
@@ -606,6 +651,7 @@
     [/(\d+)\s*სტუმარი/g, function (n) { return n + (E === 0 ? (n === 1 ? " guest" : " guests") : E === 2 ? " misafir" : " " + ruPlural(n, "гость", "гостя", "гостей")); }],
     [/(\d+)\s*ოთახი/g, function (n) { return n + (E === 0 ? (n === 1 ? " room" : " rooms") : E === 2 ? " oda" : " " + ruPlural(n, "номер", "номера", "номеров")); }],
     [/(\d+)\s*ნომერი/g, function (n) { return n + (E === 0 ? (n === 1 ? " room" : " rooms") : E === 2 ? " oda" : " " + ruPlural(n, "номер", "номера", "номеров")); }],
+    [/ფოტო\s*(\d+)/g, function (n) { return (E === 0 ? "Photo " : E === 2 ? "Fotoğraf " : "Фото ") + n; }],
     [/დარჩა\s*(\d+)/g, function (n) { return E === 0 ? "only " + n + " left" : E === 2 ? "sadece " + n + " kaldı" : "осталось " + n; }],
     [/მაქსიმუმ\s*(\d+)/g, function (n) { return E === 0 ? "maximum " + n : E === 2 ? "en fazla " + n : "максимум " + n; }],
     [/(\d+)\s*მ²/g, function (n) { return n + " m²"; }]

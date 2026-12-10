@@ -28,12 +28,26 @@
     var text = labels[document.documentElement.lang] || labels.ka;
     burger.setAttribute("aria-label", text[open ? 1 : 0]);
   }
+  /* Mirror the primary booking CTA inside the mobile drawer so mobile guests
+     (80% of traffic) always have a direct Book button in navigation. */
+  var desktopCta = header.querySelector(".navbar__cta");
+  if (desktopCta && !menu.querySelector(".navbar__mobile-cta")) {
+    var mCta = desktopCta.cloneNode(true);
+    if (mCta.tagName === "BUTTON") mCta.type = "button";
+    mCta.classList.remove("navbar__cta");
+    mCta.classList.add("navbar__mobile-cta", "btn--block");
+    menu.appendChild(mCta);
+  }
   setOpen(false);
   burger.addEventListener("click", function () {
     setOpen(burger.getAttribute("aria-expanded") !== "true");
   });
   menu.addEventListener("click", function (event) {
-    if (event.target.closest("a")) setOpen(false);
+    if (event.target.closest("a")) {
+      setOpen(false);
+    } else if (event.target.closest(".navbar__mobile-cta")) {
+      window.setTimeout(function () { setOpen(false); }, 0);
+    }
   });
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && burger.getAttribute("aria-expanded") === "true") {

@@ -254,17 +254,17 @@
   {
     "path": "/en/hotel-dighomi-tbilisi/",
     "lang": "en",
-    "label": "Hotel in Dighomi, Beliashvili Street | Hotel Agava",
+    "label": "Hotel in Dighomi, Tbilisi (800m to US Embassy, 4.8★) | Hotel Agava",
     "defaults": {
-      "title": "Hotel in Dighomi, Beliashvili Street | Hotel Agava",
-      "description": "Hotel Agava — a comfortable hotel in Dighomi, at 161 Akaki Beliashvili Street. Parking, Wi-Fi, family and jacuzzi rooms, 24/7 reception.",
+      "title": "Hotel in Dighomi, Tbilisi (800m to US Embassy, 4.8★) | Hotel Agava",
+      "description": "4.8★ hotel in Dighomi at 161 Beliashvili St. 21 rooms including family & private jacuzzi suites, free gated yard parking, Wi-Fi & 24/7 reception. Direct booking.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Hotel in Dighomi, Beliashvili Street | Hotel Agava",
-      "description": "Hotel Agava — a comfortable hotel in Dighomi, at 161 Akaki Beliashvili Street. Parking, Wi-Fi, family and jacuzzi rooms, 24/7 reception.",
+      "title": "Hotel in Dighomi, Tbilisi (800m to US Embassy, 4.8★) | Hotel Agava",
+      "description": "4.8★ hotel in Dighomi at 161 Beliashvili St. 21 rooms including family & private jacuzzi suites, free gated yard parking, Wi-Fi & 24/7 reception. Direct booking.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -308,17 +308,17 @@
   {
     "path": "/en/",
     "lang": "en",
-    "label": "Hotel in Tbilisi, Dighomi | Hotel Agava",
+    "label": "Hotel Agava Tbilisi (Dighomi) — Official Site | Direct Booking",
     "defaults": {
-      "title": "Hotel in Tbilisi, Dighomi | Hotel Agava",
-      "description": "Stay at Hotel Agava in Dighomi, Tbilisi: standard and family rooms, jacuzzi suites, Wi-Fi and parking. Check availability and book directly at Beliashvili 161.",
+      "title": "Hotel Agava Tbilisi (Dighomi) — Official Site | Direct Booking",
+      "description": "Rated 4.8★ on Google. Standard, family & private in-room jacuzzi suites at 161 Beliashvili St, 800m from US Embassy. Free gated parking, Wi-Fi & 24/7 reception.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Hotel in Tbilisi, Dighomi | Hotel Agava",
-      "description": "Stay at Hotel Agava in Dighomi, Tbilisi: standard and family rooms, jacuzzi suites, Wi-Fi and parking. Check availability and book directly at Beliashvili 161.",
+      "title": "Hotel Agava Tbilisi (Dighomi) — Official Site | Direct Booking",
+      "description": "Rated 4.8★ on Google. Standard, family & private in-room jacuzzi suites at 161 Beliashvili St, 800m from US Embassy. Free gated parking, Wi-Fi & 24/7 reception.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -326,17 +326,17 @@
   {
     "path": "/en/jacuzzi-rooms-tbilisi/",
     "lang": "en",
-    "label": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
+    "label": "Private Jacuzzi Rooms in Tbilisi — 2 In-Room Suites | Hotel Agava",
     "defaults": {
-      "title": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
-      "description": "Compare two private jacuzzi rooms at Hotel Agava in Tbilisi: the super suite and the 30 m² suite with a city view. Both rooms accommodate two guests.",
+      "title": "Private Jacuzzi Rooms in Tbilisi — 2 In-Room Suites | Hotel Agava",
+      "description": "2 private in-room jacuzzi suites in Tbilisi (rated 4.8★). No shared spa — King bed or 30 m² city-view suite, free parking & 24/7 reception. Book direct with no prepayment.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Hotel with Jacuzzi in Room, Tbilisi | Hotel Agava",
-      "description": "Compare two private jacuzzi rooms at Hotel Agava in Tbilisi: the super suite and the 30 m² suite with a city view. Both rooms accommodate two guests.",
+      "title": "Private Jacuzzi Rooms in Tbilisi — 2 In-Room Suites | Hotel Agava",
+      "description": "2 private in-room jacuzzi suites in Tbilisi (rated 4.8★). No shared spa — King bed or 30 m² city-view suite, free parking & 24/7 reception. Book direct with no prepayment.",
       "og_image": "https://hotelagava.ge/assets/agava-jacuzzi.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -356,6 +356,24 @@
       "title": "Prices and offers | Hotel Agava Tbilisi",
       "description": "Explore Hotel Agava room rates and offers in Tbilisi. Check discounts for your travel dates, included services and direct booking conditions before your stay.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    }
+  },
+  {
+    "path": "/en/privacy/",
+    "lang": "en",
+    "label": "Hotel Policies, Cancellation & Privacy | Hotel Agava Tbilisi",
+    "defaults": {
+      "title": "Hotel Policies, Cancellation & Privacy | Hotel Agava Tbilisi",
+      "description": "Booking rules, 24-hour free cancellation, cash-only payment policy, house rules and guest privacy notice for Hotel Agava (161 Beliashvili St, Tbilisi).",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "has_alternates": true,
+    "applied": {
+      "title": "Hotel Policies, Cancellation & Privacy | Hotel Agava Tbilisi",
+      "description": "Booking rules, 24-hour free cancellation, cash-only payment policy, house rules and guest privacy notice for Hotel Agava (161 Beliashvili St, Tbilisi).",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
   },
@@ -398,17 +416,17 @@
   {
     "path": "/en/rooms/",
     "lang": "en",
-    "label": "Hotel rooms in Tbilisi | Rooms and suites — Hotel Agava",
+    "label": "Hotel Rooms & Private Jacuzzi Suites in Tbilisi | Hotel Agava",
     "defaults": {
-      "title": "Hotel rooms in Tbilisi | Rooms and suites — Hotel Agava",
-      "description": "Explore the comfortable rooms at Hotel Agava in Tbilisi — standard, family and jacuzzi suites for 2–5 guests. See what is included and book direct.",
+      "title": "Hotel Rooms & Private Jacuzzi Suites in Tbilisi | Hotel Agava",
+      "description": "Compare all 8 room types at Hotel Agava Tbilisi (4.8★): standard, family rooms for 3–5 guests & private in-room jacuzzi suites. Free parking & 24h free cancellation.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Hotel rooms in Tbilisi | Rooms and suites — Hotel Agava",
-      "description": "Explore the comfortable rooms at Hotel Agava in Tbilisi — standard, family and jacuzzi suites for 2–5 guests. See what is included and book direct.",
+      "title": "Hotel Rooms & Private Jacuzzi Suites in Tbilisi | Hotel Agava",
+      "description": "Compare all 8 room types at Hotel Agava Tbilisi (4.8★): standard, family rooms for 3–5 guests & private in-room jacuzzi suites. Free parking & 24h free cancellation.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -632,17 +650,17 @@
   {
     "path": "/family-hotel-tbilisi/",
     "lang": "ka",
-    "label": "სასტუმრო ოჯახისთვის თბილისში | საოჯახო ნომრები — Hotel Agava",
+    "label": "საოჯახო სასტუმრო თბილისში — ნომრები 3–5 სტუმარზე | Hotel Agava",
     "defaults": {
-      "title": "სასტუმრო ოჯახისთვის თბილისში | საოჯახო ნომრები — Hotel Agava",
-      "description": "Hotel Agava გთავაზობთ კომფორტულ საოჯახო ნომრებს თბილისში 3–5 სტუმრისთვის. დაცული პარკინგი, Wi-Fi, საუზმე და 24/7 რეცეფცია.",
+      "title": "საოჯახო სასტუმრო თბილისში — ნომრები 3–5 სტუმარზე | Hotel Agava",
+      "description": "საოჯახო ნომრები თბილისში, დიღომში (4.8★) — 3, 4 და 5 სტუმარზე (ოროთახიანი ლუქსი 45 მ²). ფასი ნომერზეა, უფასო ეზოს პარკინგი, ლიფტი და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმრო ოჯახისთვის თბილისში | საოჯახო ნომრები — Hotel Agava",
-      "description": "Hotel Agava გთავაზობთ კომფორტულ საოჯახო ნომრებს თბილისში 3–5 სტუმრისთვის. დაცული პარკინგი, Wi-Fi, საუზმე და 24/7 რეცეფცია.",
+      "title": "საოჯახო სასტუმრო თბილისში — ნომრები 3–5 სტუმარზე | Hotel Agava",
+      "description": "საოჯახო ნომრები თბილისში, დიღომში (4.8★) — 3, 4 და 5 სტუმარზე (ოროთახიანი ლუქსი 45 მ²). ფასი ნომერზეა, უფასო ეზოს პარკინგი, ლიფტი და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/agava-family3.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -650,17 +668,17 @@
   {
     "path": "/hotel-dighomi-tbilisi/",
     "lang": "ka",
-    "label": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
+    "label": "სასტუმრო დიღომში (ბელიაშვილის 161, 4.8★) | Hotel Agava",
     "defaults": {
-      "title": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
-      "description": "Hotel Agava — კომფორტული სასტუმრო დიღომში, აკაკი ბელიაშვილის 161-ში. პარკინგი, Wi-Fi, საოჯახო და ჯაკუზიანი ნომრები, 24/7 რეცეფცია.",
+      "title": "სასტუმრო დიღომში (ბელიაშვილის 161, 4.8★) | Hotel Agava",
+      "description": "4.8★ სასტუმრო დიღომში, აშშ-ის საელჩოდან 800მ-ში. 21 ნომერი — სტანდარტული, საოჯახო და ჯაკუზიანი ლუქსები, უფასო დაცული პარკინგი ეზოში, Wi-Fi და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმრო დიღომში - ბელიაშვილის ქუჩა 161 | Hotel Agava",
-      "description": "Hotel Agava — კომფორტული სასტუმრო დიღომში, აკაკი ბელიაშვილის 161-ში. პარკინგი, Wi-Fi, საოჯახო და ჯაკუზიანი ნომრები, 24/7 რეცეფცია.",
+      "title": "სასტუმრო დიღომში (ბელიაშვილის 161, 4.8★) | Hotel Agava",
+      "description": "4.8★ სასტუმრო დიღომში, აშშ-ის საელჩოდან 800მ-ში. 21 ნომერი — სტანდარტული, საოჯახო და ჯაკუზიანი ლუქსები, უფასო დაცული პარკინგი ეზოში, Wi-Fi და 24/7 რეცეფცია.",
       "og_image": "https://hotelagava.ge/assets/exterior-1.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -704,17 +722,17 @@
   {
     "path": "/",
     "lang": "ka",
-    "label": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
+    "label": "სასტუმრო აგავა (Hotel Agava) — თბილისი, დიღომი | ოფიციალური საიტი",
     "defaults": {
-      "title": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
-      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე - ნომრები და ლუქსები ჯაკუზით, საუზმე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
+      "title": "სასტუმრო აგავა (Hotel Agava) — თბილისი, დიღომი | ოფიციალური საიტი",
+      "description": "ოფიციალური საიტი · 4.8★ Google-ზე. ნომრები და პირადი ჯაკუზიანი ლუქსები დიღომში, ბელიაშვილის 161-ზე — უფასო პარკინგი, Wi-Fi, 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმრო თბილისში, დიღომში | სასტუმრო აგავა (Hotel Agava)",
-      "description": "სასტუმრო აგავა დიღომში, ბელიაშვილის 161-ზე - ნომრები და ლუქსები ჯაკუზით, საუზმე, უფასო პარკინგი, Wi-Fi და 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
+      "title": "სასტუმრო აგავა (Hotel Agava) — თბილისი, დიღომი | ოფიციალური საიტი",
+      "description": "ოფიციალური საიტი · 4.8★ Google-ზე. ნომრები და პირადი ჯაკუზიანი ლუქსები დიღომში, ბელიაშვილის 161-ზე — უფასო პარკინგი, Wi-Fi, 24/7 რეცეფცია. დაჯავშნეთ პირდაპირ.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -752,6 +770,24 @@
       "title": "ფასები და შეთავაზებები | სასტუმრო აგავა, თბილისი",
       "description": "Hotel Agava-ს ნომრების ფასები და შეთავაზებები თბილისში. ნახეთ არჩეულ თარიღებზე მოქმედი ფასდაკლებები, ფასში შემავალი სერვისები და დაჯავშნის პირობები.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    }
+  },
+  {
+    "path": "/privacy/",
+    "lang": "ka",
+    "label": "წესები, გაუქმება და კონფიდენციალურობა | Hotel Agava",
+    "defaults": {
+      "title": "წესები, გაუქმება და კონფიდენციალურობა | Hotel Agava",
+      "description": "სასტუმრო აგავას (თბილისი, ბელიაშვილის 161) განთავსების წესები, გაუქმების პირობები, ნაღდი ანგარიშსწორება და პერსონალურ მონაცემთა დაცვის პოლიტიკა.",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "has_alternates": true,
+    "applied": {
+      "title": "წესები, გაუქმება და კონფიდენციალურობა | Hotel Agava",
+      "description": "სასტუმრო აგავას (თბილისი, ბელიაშვილის 161) განთავსების წესები, გაუქმების პირობები, ნაღდი ანგარიშსწორება და პერსონალურ მონაცემთა დაცვის პოლიტიკა.",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
   },
@@ -794,17 +830,17 @@
   {
     "path": "/rooms/",
     "lang": "ka",
-    "label": "სასტუმროს ნომრები თბილისში | Hotel Agava",
+    "label": "სასტუმროს ნომრები თბილისში — ჯაკუზიანი და საოჯახო | Hotel Agava",
     "defaults": {
-      "title": "სასტუმროს ნომრები თბილისში | Hotel Agava",
-      "description": "აღმოაჩინეთ Hotel Agava-ს კომფორტული ნომრები თბილისში — სტანდარტული, საოჯახო და ჯაკუზიანი ლუქსები 2–5 სტუმრისთვის. ნახეთ პირობები და დაჯავშნეთ.",
+      "title": "სასტუმროს ნომრები თბილისში — ჯაკუზიანი და საოჯახო | Hotel Agava",
+      "description": "21 ნომერი თბილისში, დიღომში (4.8★): სტანდარტული, საოჯახო 3–5 სტუმარზე და პირადი ჯაკუზიანი ლუქსები. უფასო პარკინგი, 24/7 რეცეფცია, წინასწარი გადახდის გარეშე.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "სასტუმროს ნომრები თბილისში | Hotel Agava",
-      "description": "აღმოაჩინეთ Hotel Agava-ს კომფორტული ნომრები თბილისში — სტანდარტული, საოჯახო და ჯაკუზიანი ლუქსები 2–5 სტუმრისთვის. ნახეთ პირობები და დაჯავშნეთ.",
+      "title": "სასტუმროს ნომრები თბილისში — ჯაკუზიანი და საოჯახო | Hotel Agava",
+      "description": "21 ნომერი თბილისში, დიღომში (4.8★): სტანდარტული, საოჯახო 3–5 სტუმარზე და პირადი ჯაკუზიანი ლუქსები. უფასო პარკინგი, 24/7 რეცეფცია, წინასწარი გადახდის გარეშე.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1082,17 +1118,17 @@
   {
     "path": "/ru/",
     "lang": "ru",
-    "label": "Отель в Тбилиси, Дигоми | Агава",
+    "label": "Отель Агава в Тбилиси (Дигоми) — Официальный сайт | Прямая бронь",
     "defaults": {
-      "title": "Отель в Тбилиси, Дигоми | Агава",
-      "description": "Отель Агава в Дигоми, Тбилиси: стандартные и семейные номера, люксы с джакузи, Wi-Fi и парковка. Проверьте даты и бронируйте напрямую. Белиашвили, 161.",
+      "title": "Отель Агава в Тбилиси (Дигоми) — Официальный сайт | Прямая бронь",
+      "description": "Рейтинг 4.8★ в Google. Стандартные, семейные номера и люксы с личным джакузи на ул. Белиашвили 161 (800 м от посольства США). Бесплатная парковка, Wi-Fi, 24/7.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Отель в Тбилиси, Дигоми | Агава",
-      "description": "Отель Агава в Дигоми, Тбилиси: стандартные и семейные номера, люксы с джакузи, Wi-Fi и парковка. Проверьте даты и бронируйте напрямую. Белиашвили, 161.",
+      "title": "Отель Агава в Тбилиси (Дигоми) — Официальный сайт | Прямая бронь",
+      "description": "Рейтинг 4.8★ в Google. Стандартные, семейные номера и люксы с личным джакузи на ул. Белиашвили 161 (800 м от посольства США). Бесплатная парковка, Wi-Fi, 24/7.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -1130,6 +1166,24 @@
       "title": "Цены и предложения | Отель Агава, Тбилиси",
       "description": "Цены и предложения отеля Агава в Тбилиси. Проверьте скидки на даты поездки, узнайте, что входит в стоимость номера, и ознакомьтесь с условиями бронирования.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    }
+  },
+  {
+    "path": "/ru/privacy/",
+    "lang": "ru",
+    "label": "Правила проживания, отмена и конфиденциальность | Отель Агава",
+    "defaults": {
+      "title": "Правила проживания, отмена и конфиденциальность | Отель Агава",
+      "description": "Правила бронирования, бесплатная отмена за 24 часа, оплата наличными и политика конфиденциальности Отеля Агава в Тбилиси (ул. Белиашвили, 161).",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "has_alternates": true,
+    "applied": {
+      "title": "Правила проживания, отмена и конфиденциальность | Отель Агава",
+      "description": "Правила бронирования, бесплатная отмена за 24 часа, оплата наличными и политика конфиденциальности Отеля Агава в Тбилиси (ул. Белиашвили, 161).",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
   },
@@ -1172,17 +1226,17 @@
   {
     "path": "/ru/rooms/",
     "lang": "ru",
-    "label": "Номера отеля в Тбилиси | Комнаты и люксы — Отель Агава",
+    "label": "Номера и люксы с джакузи в Тбилиси — 8 категорий | Отель Агава",
     "defaults": {
-      "title": "Номера отеля в Тбилиси | Комнаты и люксы — Отель Агава",
-      "description": "Комфортные номера отеля Агава в Тбилиси — стандартные, семейные и люксы с джакузи на 2–5 гостей. Условия проживания и прямое бронирование.",
+      "title": "Номера и люксы с джакузи в Тбилиси — 8 категорий | Отель Агава",
+      "description": "21 номер в Тбилиси, Дигоми (рейтинг 4.8★): стандартные, семейные на 3–5 гостей и люксы с личным джакузи. Бесплатная парковка, 24/7 ресепшен. Бронируйте напрямую.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Номера отеля в Тбилиси | Комнаты и люксы — Отель Агава",
-      "description": "Комфортные номера отеля Агава в Тбилиси — стандартные, семейные и люксы с джакузи на 2–5 гостей. Условия проживания и прямое бронирование.",
+      "title": "Номера и люксы с джакузи в Тбилиси — 8 категорий | Отель Агава",
+      "description": "21 номер в Тбилиси, Дигоми (рейтинг 4.8★): стандартные, семейные на 3–5 гостей и люксы с личным джакузи. Бесплатная парковка, 24/7 ресепшен. Бронируйте напрямую.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
@@ -1676,17 +1730,17 @@
   {
     "path": "/tr/",
     "lang": "tr",
-    "label": "Tiflis Dighomi Oteli | Hotel Agava",
+    "label": "Hotel Agava Tiflis (Dighomi) — Resmi Site | Direkt Rezervasyon",
     "defaults": {
-      "title": "Tiflis Dighomi Oteli | Hotel Agava",
-      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161. Doğrudan rezervasyon yapın.",
+      "title": "Hotel Agava Tiflis (Dighomi) — Resmi Site | Direkt Rezervasyon",
+      "description": "Google'da 4.8★ puanlı. Tiflis Beliaşvili 161'de özel jakuzili süitler, aile ve standart odalar. Ücretsiz kapalı otopark, Wi-Fi ve 7/24 resepsiyon. Ön ödemesiz.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Tiflis Dighomi Oteli | Hotel Agava",
-      "description": "Tiflis Dighomi’de Hotel Agava: standart ve aile odaları, jakuzili süitler, Wi-Fi ve otopark. Beliashvili 161. Doğrudan rezervasyon yapın.",
+      "title": "Hotel Agava Tiflis (Dighomi) — Resmi Site | Direkt Rezervasyon",
+      "description": "Google'da 4.8★ puanlı. Tiflis Beliaşvili 161'de özel jakuzili süitler, aile ve standart odalar. Ücretsiz kapalı otopark, Wi-Fi ve 7/24 resepsiyon. Ön ödemesiz.",
       "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large, max-snippet:-1"
     }
@@ -1724,6 +1778,24 @@
       "title": "Fiyatlar ve teklifler | Otel Agava, Tiflis",
       "description": "Hotel Agava'nın Tiflis'teki oda fiyatları ve teklifleri: tarihlerinize göre indirimler, fiyata dâhil hizmetler ve rezervasyon koşulları.",
       "og_image": "https://hotelagava.ge/assets/agava-standard.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    }
+  },
+  {
+    "path": "/tr/privacy/",
+    "lang": "tr",
+    "label": "Otel Kuralları, İptal ve Gizlilik Politikası | Hotel Agava Tiflis",
+    "defaults": {
+      "title": "Otel Kuralları, İptal ve Gizlilik Politikası | Hotel Agava Tiflis",
+      "description": "Hotel Agava Tiflis (Beliaşvili Cad. 161) konaklama kuralları, 24 saat ücretsiz iptal, yalnızca nakit ödeme politikası ve kişisel veri gizlilik bildirimi.",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "has_alternates": true,
+    "applied": {
+      "title": "Otel Kuralları, İptal ve Gizlilik Politikası | Hotel Agava Tiflis",
+      "description": "Hotel Agava Tiflis (Beliaşvili Cad. 161) konaklama kuralları, 24 saat ücretsiz iptal, yalnızca nakit ödeme politikası ve kişisel veri gizlilik bildirimi.",
+      "og_image": "https://hotelagava.ge/assets/hero.jpg",
       "robots": "index, follow, max-image-preview:large"
     }
   },
@@ -1766,17 +1838,17 @@
   {
     "path": "/tr/rooms/",
     "lang": "tr",
-    "label": "Tiflis'te otel odaları | Odalar ve süitler — Otel Agava",
+    "label": "Tiflis Otel Odaları ve Özel Jakuzili Süitler | Hotel Agava",
     "defaults": {
-      "title": "Tiflis'te otel odaları | Odalar ve süitler — Otel Agava",
-      "description": "Otel Agava'nın Tiflis'teki konforlu odaları — 2–5 kişilik standart, aile ve jakuzili süitler. Koşulları görün ve doğrudan rezervasyon yapın.",
+      "title": "Tiflis Otel Odaları ve Özel Jakuzili Süitler | Hotel Agava",
+      "description": "Tiflis Dighomi'de 21 oda (4.8★): standart, 3–5 kişilik aile odaları ve özel jakuzili süitler. Ücretsiz otopark, 7/24 resepsiyon, 24 saat ücretsiz iptal. Direkt rezervasyon.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     },
     "has_alternates": true,
     "applied": {
-      "title": "Tiflis'te otel odaları | Odalar ve süitler — Otel Agava",
-      "description": "Otel Agava'nın Tiflis'teki konforlu odaları — 2–5 kişilik standart, aile ve jakuzili süitler. Koşulları görün ve doğrudan rezervasyon yapın.",
+      "title": "Tiflis Otel Odaları ve Özel Jakuzili Süitler | Hotel Agava",
+      "description": "Tiflis Dighomi'de 21 oda (4.8★): standart, 3–5 kişilik aile odaları ve özel jakuzili süitler. Ücretsiz otopark, 7/24 resepsiyon, 24 saat ücretsiz iptal. Direkt rezervasyon.",
       "og_image": "https://hotelagava.ge/assets/agava-lux.jpg",
       "robots": "index, follow, max-image-preview:large"
     }

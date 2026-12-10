@@ -67,11 +67,12 @@
       { url: "assets/room-standard-2.webp", alt: "სტანდარტული ოთახი", caption: "" }
     ],
     gallery_breakfast: [
-      { url: "assets/room-lux-2.webp", alt: "საუზმე", caption: "საუზმე" }
+      { url: "assets/exterior-2.webp", alt: "სასტუმრო აგავას სასადილო და ლობი — საუზმის სივრცე", caption: "საუზმის დარბაზი" },
+      { url: "assets/agava-yard-terrace.webp", alt: "სასტუმრო აგავას გადახურული ეზოს ტერასა", caption: "ეზოს ტერასა" }
     ],
     gallery_hotel: [
-      { url: "assets/room-superlux-2.webp", alt: "ლუქსი", caption: "სასტუმრო" },
-      { url: "assets/exterior-1.webp", alt: "სასტუმრო", caption: "ჩვენი შენობა" }
+      { url: "assets/agava-jacuzzi.webp", alt: "სუპერ ლუქსი პირადი ჯაკუზით — სასტუმრო აგავა", caption: "სუპერ ლუქსი ჯაკუზით" },
+      { url: "assets/exterior-1.webp", alt: "სასტუმრო აგავას შენობა დიღომში", caption: "ჩვენი შენობა" }
     ]
   };
 
@@ -125,8 +126,11 @@
         return;
       }
       if (group) group.style.display = "";
+      host.classList.toggle("gallery__grid--single", items.length === 1);
+      host.classList.toggle("gallery__grid--pair", items.length === 2);
       host.innerHTML = items.map(function (item, index) {
-        return '<figure class="gallery__item' + (index % 2 === 0 ? " gallery__item--wide" : "") + ' reveal is-visible"><img ' + imgAttrs(item.url, "(max-width: 700px) 92vw, 50vw") + ' alt="' + (item.alt || "") + '" loading="lazy" decoding="async"><figcaption>' + (item.caption || "") + '</figcaption></figure>';
+        var wide = items.length > 2 && index % 2 === 0;
+        return '<figure class="gallery__item' + (wide ? " gallery__item--wide" : "") + ' reveal is-visible"><img ' + imgAttrs(item.url, items.length === 1 ? "(max-width: 700px) 92vw, 900px" : "(max-width: 700px) 92vw, 50vw") + ' alt="' + (item.alt || "") + '" loading="lazy" decoding="async"><figcaption>' + (item.caption || "") + '</figcaption></figure>';
       }).join("");
     }
 
@@ -153,8 +157,13 @@
 
   var ARROW_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
 
+  function tr(s) {
+    return window.AGAVA_T ? window.AGAVA_T(s) : s;
+  }
+
   function sliderHTML(room) {
     var multi = room.images.length > 1;
+    var roomAlt = tr(room.alt);
     var html = '<div class="room-slider__track">' +
       /* the grid sits below the hero, so even the first photo of each card
          waits for the scroll — eight eager JPGs were competing with the
@@ -165,18 +174,18 @@
         // Only expose a slide's URLs when the visitor selects it.
         if (idx > 0) attrs = attrs.replace(/\b(src|srcset|sizes)=/g, 'data-$1=');
         return '<img ' + attrs +
-          ' alt="' + room.alt + '" loading="lazy" decoding="async"' +
+          ' alt="' + roomAlt + '" loading="lazy" decoding="async"' +
           ' class="room-slider__img' + (idx === 0 ? " is-active" : "") + '">';
       }).join("") +
       "</div>";
     if (multi) {
       html +=
-        '<button type="button" class="room-slider__arrow room-slider__arrow--prev" data-dir="-1" aria-label="წინა ფოტო">' + ARROW_SVG + "</button>" +
-        '<button type="button" class="room-slider__arrow room-slider__arrow--next" data-dir="1" aria-label="შემდეგი ფოტო">' + ARROW_SVG + "</button>" +
+        '<button type="button" class="room-slider__arrow room-slider__arrow--prev" data-dir="-1" aria-label="' + tr("წინა ფოტო") + '">' + ARROW_SVG + "</button>" +
+        '<button type="button" class="room-slider__arrow room-slider__arrow--next" data-dir="1" aria-label="' + tr("შემდეგი ფოტო") + '">' + ARROW_SVG + "</button>" +
         '<div class="room-slider__dots">' +
           room.images.map(function (_, idx) {
             return '<button type="button" class="room-slider__dot' + (idx === 0 ? " is-active" : "") +
-              '" data-idx="' + idx + '" aria-pressed="' + (idx === 0 ? 'true' : 'false') + '" aria-label="ფოტო ' + (idx + 1) + '"></button>';
+              '" data-idx="' + idx + '" aria-pressed="' + (idx === 0 ? 'true' : 'false') + '" aria-label="' + tr("ფოტო " + (idx + 1)) + '"></button>';
           }).join("") +
         "</div>";
     }
@@ -376,12 +385,13 @@
         counterObserver.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.6 });
-  /* The HTML ships the real figure so crawlers and no-JS visitors read
-     "21 rooms", not "0". Zero it only here, once we know the animation
-     will actually run. */
+  }, { threshold: 0.15 });
+  /* Keep the real figures in the DOM so anchor jumps past #stats never leave
+     counters stuck at 0; animate only when a counter enters from below. */
   counters.forEach(function (el) {
-    if (!prefersReducedMotion) el.textContent = "0";
+    if (prefersReducedMotion) return;
+    var rect = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+    if (rect && rect.top < 0) return;
     counterObserver.observe(el);
   });
 

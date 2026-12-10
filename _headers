@@ -27,11 +27,21 @@
   X-Robots-Tag: noindex, nofollow
 
 /*
-  Strict-Transport-Security: max-age=31536000
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Language: ka
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+/en/*
+  Content-Language: en
+
+/ru/*
+  Content-Language: ru
+
+/tr/*
+  Content-Language: tr
 
 /data/seo-pages.json
   Access-Control-Allow-Origin: *
