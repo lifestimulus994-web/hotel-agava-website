@@ -80,10 +80,16 @@ function faqSchema(f, h) {
   });
 }
 
-/* the Offer under each HotelRoom, found by the room's own url */
+/* the Offer (and optional UnitPriceSpecification) under each HotelRoom, found by the room's own url */
 function offerSchema(h) {
   return h.replace(/(<script type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g, (all, open, body, close) => {
     if (!body.includes('"HotelRoom"')) return all;
+    body = body.replace(/("url":"https:\/\/hotelagava\.ge\/(?:[a-z]{2}\/)?rooms\/([a-z0-9-]+)\/"[\s\S]*?"@type":"Offer","price":)(\d+)([\s\S]*?"@type":"UnitPriceSpecification","price":)(\d+)/g,
+      (m, head, slug, _p1, mid, _p2) => {
+        if (!BY[slug]) return m;
+        if (head.indexOf('"@type":"HotelRoom"') > 0 || mid.indexOf('"@type":"HotelRoom"') > 0) return m;
+        return head + pays(BY[slug]) + mid + pays(BY[slug]);
+      });
     body = body.replace(/("url":"https:\/\/hotelagava\.ge\/(?:[a-z]{2}\/)?rooms\/([a-z0-9-]+)\/"[\s\S]*?"@type":"Offer","price":)(\d+)/g,
       (m, head, slug, _p) => {
         if (!BY[slug]) return m;
