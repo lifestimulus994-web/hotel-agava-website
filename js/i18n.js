@@ -120,7 +120,7 @@
     "ვრცელი ფოიე, მყუდრო ეზო, დაცული პარკინგი და ყურადღებიანი პერსონალი — ყველაფერი თქვენი სრულყოფილი დასვენებისთვის:":
       "Geniş lobi, şirin avlu, güvenli otopark ve ilgili personel — kusursuz konaklamanız için her şey:",
     "ელეგანტური ლუქსი და სტანდარტული ოთახები": "Zarif süitler ve standart odalar",
-    "საოჯახო ნომრები 3–4 სტუმარზე": "3–4 misafir için aile odaları",
+    "საოჯახო ნომრები 3–5 სტუმარზე": "3–5 misafir için aile odaları",
     "გაიგეთ მეტი": "Daha fazla bilgi",
     "დახვეწილი და მყუდრო": "Zarif ve huzurlu",
     "თანამედროვე და კომფორტული": "Modern ve konforlu",
@@ -406,7 +406,7 @@
       ["A spacious lobby, cosy courtyard, secure parking and attentive staff — everything for your perfect stay:",
        "Просторное фойе, уютный двор, охраняемая парковка и внимательный персонал — всё для вашего идеального отдыха:"],
     "ელეგანტური ლუქსი და სტანდარტული ოთახები": ["Elegant suites and standard rooms", "Элегантные люксы и стандартные номера"],
-    "საოჯახო ნომრები 3–4 სტუმარზე": ["Family rooms for 3–4 guests", "Семейные номера на 3–4 гостей"],
+    "საოჯახო ნომრები 3–5 სტუმარზე": ["Family rooms for 3–5 guests", "Семейные номера на 3–5 гостей"],
     "გაიგეთ მეტი": ["Learn more", "Узнать больше"],
     "დახვეწილი და მყუდრო": ["Refined & cosy", "Изысканно и уютно"],
     "თანამედროვე და კომფორტული": ["Modern & comfortable", "Современно и комфортно"],
